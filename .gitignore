@@ -1,0 +1,44 @@
+/target/
+/reports/
+*.log
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+/data/
+
+# Local build, test and coverage output
+/coverage/
+/tmp/
+*.profraw
+*.profdata
+*.gcda
+*.gcno
+
+# Local credentials and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.crt
+*.csr
+*.der
+*.token
+*.secret
+credentials.json
+credentials.yml
+credentials.yaml
+
+# Editor and operating-system files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local reference-server and migration fixtures
+/target/reference/
+/target/official-server-artifacts/

@@ -1,0 +1,33 @@
+[package]
+name = "hadoop-jobs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+anyhow = "1"
+crc32fast = "1"
+hadoop-client = { path = "../client" }
+hadoop-protocol = { path = "../protocol" }
+hadoop-ipc = { path = "../ipc" }
+prost = "0.14"
+axum = "0.8"
+clap = { version = "4", features = ["derive"] }
+fs2 = "0.4"
+reqwest = { version = "0.12", default-features = false, features = ["json", "blocking", "rustls-tls"] }
+sha2 = "0.10"
+tokio-util = { version = "0.7", features = ["io"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["full"] }
+tempfile = "3"
+
+[dev-dependencies]
+
+[build-dependencies]
+protox = "0.9"
+prost-build = "0.14"
+
+[lints]
+workspace = true

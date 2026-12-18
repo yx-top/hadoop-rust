@@ -1,0 +1,3841 @@
+{
+  "timestamp_utc": "2026-12-17T08:54:07.046530+00:00",
+  "work": "/tmp/hadoop-reference-runs/server-compare-oin0o71z",
+  "java_home": "/tmp/hadoop-reference-jre",
+  "artifact_lock_sha256": "6a0fde99ec1aa26a6e507c71908b970f6c1874c762577787ae7626726c1a779e",
+  "server_source_sha256": "6ecff5880af8ad3f3d0c867a42af28af03c355f2c1087aa037298226e64b8d3d",
+  "compiler_exit_code": 0,
+  "scope": "official Hadoop3.5.0 server loopback-only; same Rust CLI both endpoints; SIMPLE isolated test only",
+  "server_class_sha256": "0c32c47722865383b233fa04940b68ad60a69ed09ee3f3ef63c098b049d54b18",
+  "server_command": [
+    "/tmp/hadoop-reference-jre/bin/java",
+    "-Xms128m",
+    "-Xmx1g",
+    "-Djava.net.preferIPv4Stack=true",
+    "-cp",
+    "/tmp/hadoop-reference-runs/server-compare-oin0o71z/classes:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/aopalliance-repackaged-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/audience-annotations-0.12.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/avro-1.11.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/bcprov-jdk18on-1.82.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-cli-1.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-codec-1.15.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-collections4-4.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-compress-1.26.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-configuration2-2.10.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-daemon-1.0.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-io-2.16.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-lang3-3.18.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-logging-1.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-math3-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-net-3.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-text-1.14.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-client-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-framework-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-recipes-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/dnsjava-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/failureaccess-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/gson-2.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/guava-33.4.8-jre.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-annotations-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-auth-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-common-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-client-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-guava-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-protobuf_3_25-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-api-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-locator-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-utils-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpclient-4.5.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpcore-4.4.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/istack-commons-runtime-3.0.12.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/j2objc-annotations-3.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-annotations-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-core-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-databind-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-1.2.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-api-1.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.annotation-api-1.3.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.inject-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet-api-4.0.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet.jsp-api-2.3.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.validation-api-2.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.ws.rs-api-2.1.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.xml.bind-api-2.3.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javassist-3.30.2-GA.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javax.servlet-api-3.1.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jaxb-runtime-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-client-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-common-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-core-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-hk2-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-server-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-http-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-io-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-security-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-server-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-servlet-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-ajax-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-webapp-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-xml-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsch-0.1.55.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jspecify-1.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsr305-3.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-core-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-crypto-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-asn1-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-config-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-pkix-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/leveldbjni-all-1.8.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/metrics-core-3.2.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-all-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-buffer-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-haproxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http2-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-memcache-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-mqtt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-redis-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-smtp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-socks-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-stomp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-xml-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-proxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-ssl-ocsp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-classes-macos-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-kqueue-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-riscv64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-unix-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-rxtx-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-sctp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-udt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/nimbus-jose-jwt-10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/osgi-resource-locator-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/re2j-1.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/reload4j-1.2.22.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-api-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-simple-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/snappy-java-1.1.10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/stax2-api-4.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/txw2-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/woodstox-core-5.4.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-3.8.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-jute-3.8.6.jar",
+    "ReferenceServer",
+    "/tmp/hadoop-reference-runs/server-compare-oin0o71z/server"
+  ],
+  "server": {
+    "namenode": "127.0.0.1:46831",
+    "datanodes": 3,
+    "hadoop": "3.5.0",
+    "loopback_only": true
+  },
+  "native_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "100",
+    "--bytes",
+    "1048576",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "4",
+    "--replication",
+    "3",
+    "--payload-seed",
+    "hadoop-3.5.0-server-comparison-v1",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-oin0o71z/native-load.json"
+  ],
+  "native_load_exit_code": 0,
+  "native_load": {
+    "timestamp_utc": "2026-12-17T08:54:27.771264+00:00",
+    "mode": "owned-loopback",
+    "samples_per_phase": 100,
+    "concurrency": 4,
+    "bytes_per_file": 1048576,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "b1fca52ab293e1f0a0c098fb092f7e68bcf025475fdc6c147fc025880fbbddf6",
+    "remote_prefix": "/native-load-a6d0f207633540f7b38d5211341890f1",
+    "work_dir": "/tmp/native-load-pc4s3cs8",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "2b2454d518eff88a3f21c6c2f8890001002cbe85cccc86bcad89c358f9cce91c",
+    "binary_sha256": {
+      "namenode": "22adcb2d81c0fd9aeb2eb7a24d35931660851d0eee20816238e418a411500553",
+      "datanode": "f3b4f3c658901a4862917cb930b6585593fe8c153fe6c892172f6c3932deaba4",
+      "hdfs": "c74df725a98ebc1ca41a0a50a6e491039deb8dfa397b79189770a5daed95373f"
+    },
+    "namenode": "127.0.0.1:33999",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:33999",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/namenode",
+        "--bind",
+        "127.0.0.1:33999",
+        "--data-dir",
+        "/tmp/native-load-pc4s3cs8/nn",
+        "--allow-insecure-simple",
+        "--datanode",
+        "127.0.0.1:47677",
+        "--datanode",
+        "127.0.0.1:33167",
+        "--datanode",
+        "127.0.0.1:52277"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:47677",
+        "--data-dir",
+        "/tmp/native-load-pc4s3cs8/dn-47677",
+        "--namenode",
+        "127.0.0.1:33999",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:33167",
+        "--peer",
+        "127.0.0.1:52277"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:33167",
+        "--data-dir",
+        "/tmp/native-load-pc4s3cs8/dn-33167",
+        "--namenode",
+        "127.0.0.1:33999",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:47677",
+        "--peer",
+        "127.0.0.1:52277"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:52277",
+        "--data-dir",
+        "/tmp/native-load-pc4s3cs8/dn-52277",
+        "--namenode",
+        "127.0.0.1:33999",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:47677",
+        "--peer",
+        "127.0.0.1:33167"
+      ]
+    ],
+    "owned_pids": [
+      498,
+      499,
+      504,
+      508
+    ],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-a6d0f207633540f7b38d5211341890f1/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 1048576,
+        "read_sha256": "b1fca52ab293e1f0a0c098fb092f7e68bcf025475fdc6c147fc025880fbbddf6",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 52.26597078899795,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 1.9132907796491196,
+        "latency_ms": {
+          "p50": 2046.4860159991076,
+          "p95": 2428.401749999466,
+          "p99": 2967.0939930001623
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 1968.668549998256,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 1983.500729998923,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 1977.4119219982822,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 2262.612981001439,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 2941.8090779981867,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 2967.0939930001623,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 2967.244750001555,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 2803.446158002771,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 1768.491085000278,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 1777.5519200004055,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 1785.2815129990631,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 1660.7930139980454,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 1762.8947229968617,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 1781.837299997278,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 1803.0025500011106,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 1782.075397000881,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 2266.982043001917,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 2344.259814999532,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 2350.1554840004246,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 2392.776723001589,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 2451.4149839997117,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 2338.5531649983022,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 2411.987149000197,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 2428.401749999466,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 1946.9102240000211,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 2027.2088419987995,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 1970.9313439998368,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 2009.0756319987122,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 1979.9312420000206,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 2003.6214089996065,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 2049.450752001576,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 1945.0846319996344,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 2152.5938519989722,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 2081.306054002198,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 2105.0287780017243,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 2091.616402998625,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 2064.528598002653,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 2138.3072009994066,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 2046.4860159991076,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 2139.270874999056,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 1804.4609140015382,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 1752.9294199994183,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 1735.0857220008038,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 1774.2316909971123,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 1783.370881999872,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 1779.0417249998427,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 1759.4629539999005,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 1829.5124960022804,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 2010.2162450020842,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 2054.0490669991414,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 2131.0758469990105,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 1935.439884000516,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 2234.9579840010847,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 2223.2634639985918,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 2197.292078999453,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 2230.207237000286,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 2045.864748000895,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 1994.7756879992085,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 1983.4971659984149,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 2012.8193569980795,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 1829.7416200002772,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 1908.5242660003132,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 1939.7938100009924,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 1964.8221180032124,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 2068.129098999634,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 1965.6051089987159,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 2098.2256479983334,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 2080.922840999847,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 2293.156739000551,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 2196.9939320006233,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 2236.5689570033283,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 2403.491502998804,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 2170.7185720006237,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 2004.3545160006033,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 2016.9019380009559,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 1947.8017639994505,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 2091.9604139999137,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 2125.0948880006035,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 2027.742179998313,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 2106.756895002036,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 1924.477835997095,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 1895.7930279975699,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 1921.7988029995468,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 1891.6241289989557,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 2226.1925650018384,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 2147.5735009989876,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 2123.1223469985707,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 2181.5734279989556,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 2071.433511999203,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 2118.4276860003592,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 1995.231248998607,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 2036.0370039998088,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 2388.7540249997983,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 2245.9391330012295,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 2266.75315600005,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 2321.974763999606,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 2077.9623229973367,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 2028.0884980020346,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 2078.3974539990595,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 1980.9905699985393,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 0.5314067810031702,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 188.1797590373681,
+        "latency_ms": {
+          "p50": 18.53196899901377,
+          "p95": 39.13744899909943,
+          "p99": 41.918283997802064
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 41.918283997802064,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 39.915929999551736,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 38.804681000328856,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 38.75900200000615,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 42.60375500234659,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 40.819818001182284,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 41.584848000638885,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 39.13744899909943,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 33.30403799918713,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 34.6928819999448,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 30.54039299968281,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 31.467942000745097,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 17.791062000469537,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 17.662971000390826,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 21.160455002245726,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 18.84648800114519,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 19.210410999221494,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 19.255580999015365,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 18.299604002095293,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 18.41558700107271,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 18.217630000435747,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 17.89544499843032,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 17.81493900125497,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 16.159283000888536,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 18.607048001285875,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 18.82800000021234,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 20.153568999376148,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 17.313021002337337,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 17.602374999114545,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 18.2782119991316,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 15.401779000967508,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 20.436239003174705,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 21.960133999527898,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 19.273576999694342,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 20.75096000044141,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 20.608661998267053,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 18.577741000626702,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 20.20369299862068,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 15.398709001601674,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 18.465810997440713,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 20.37352600018494,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 20.8830340015993,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 17.683247999229934,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 20.19576200109441,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 19.28578599836328,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 19.770941999013303,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 20.79774300000281,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 18.511467998905573,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 16.964509999525035,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 18.67007500186446,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 15.30688900311361,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 18.78048599974136,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 18.644959996890975,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 18.97526500033564,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 20.143015000940068,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 23.74035300090327,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 18.53196899901377,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 17.836997998529114,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 17.55547999709961,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 17.336518998490646,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 20.43184700232814,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 20.79119699919829,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 19.120687000395264,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 22.080053997342475,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 19.03663800112554,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 18.495723001251463,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 18.700125001487322,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 18.10740000291844,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 20.85346099920571,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 20.279911997931777,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 17.68644800176844,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 19.20377599890344,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 17.60583700161078,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 17.644423998717684,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 17.812650999985635,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 17.115121001552325,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 17.72887299739523,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 17.730880997987697,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 16.714284000045154,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 17.311067000264302,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 16.32101699942723,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 18.715575999522116,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 16.304965000017546,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 19.009864998224657,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 19.144337999023264,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 17.161458999908064,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 18.452484997396823,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 16.909866000787588,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 16.46160800009966,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 16.694163998181466,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 15.275829999154666,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 18.37109600091935,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 15.30694999746629,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 15.855138000915758,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 17.628068999329116,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 16.956736999418354,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 17.591096999240108,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 16.499647997989086,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 17.76818399957847,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 16.010318999178708,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 52.797522208999,
+    "full_content_verified": true,
+    "remote_cleanup_ok": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "official_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "100",
+    "--bytes",
+    "1048576",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "4",
+    "--replication",
+    "3",
+    "--payload-seed",
+    "hadoop-3.5.0-server-comparison-v1",
+    "--namenode",
+    "127.0.0.1:46831",
+    "--keep-remote",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-oin0o71z/official-load.json"
+  ],
+  "official_load_exit_code": 0,
+  "official_load": {
+    "timestamp_utc": "2026-12-17T08:55:22.480228+00:00",
+    "mode": "existing",
+    "samples_per_phase": 100,
+    "concurrency": 4,
+    "bytes_per_file": 1048576,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "b1fca52ab293e1f0a0c098fb092f7e68bcf025475fdc6c147fc025880fbbddf6",
+    "remote_prefix": "/native-load-36ffe08006df44e9b8b0b9e5b98cb068",
+    "work_dir": "/tmp/native-load-5bz1wd7y",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "2b2454d518eff88a3f21c6c2f8890001002cbe85cccc86bcad89c358f9cce91c",
+    "namenode": "127.0.0.1:46831",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:46831",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [],
+    "owned_pids": [],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-36ffe08006df44e9b8b0b9e5b98cb068/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 1048576,
+        "read_sha256": "b1fca52ab293e1f0a0c098fb092f7e68bcf025475fdc6c147fc025880fbbddf6",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 17.460671389002528,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 5.727156635167205,
+        "latency_ms": {
+          "p50": 617.9532700007258,
+          "p95": 1040.7638889992086,
+          "p99": 1484.6104579992243
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 1484.6104579992243,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 786.5004340019368,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 1480.1519569991797,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 700.7698650013481,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 870.7738849989255,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 773.8446639996255,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 647.7984569974069,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 542.6467069992214,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 700.9571389971825,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 693.3681429982244,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 2919.570095000381,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 1440.9134359993914,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 1028.6488120000286,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 1018.3042650023708,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 622.2839350011782,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 711.5049200001522,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 827.5101479994191,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 836.4610280004854,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 1030.142773000989,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 604.0297750005266,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 672.9237030012882,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 655.37265400053,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 562.5082639999164,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 534.9959710001713,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 671.4040170008957,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 569.1944360005436,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 551.8826600018656,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 526.2824279998313,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 579.2289549972338,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 553.3910449994437,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 542.5440959988919,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 538.2418269982736,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 564.9737700005062,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 459.3153799978609,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 565.9649539993552,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 565.3202360008436,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 588.6477880012535,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 553.6554719983542,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 542.6052729999356,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 535.7506460022705,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 639.1612529987469,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 536.9684840006812,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 529.4595880004636,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 521.3875929985079,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 552.0192660005705,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 549.0587120002601,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 647.7577590012515,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 500.4317599996284,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 460.88193300238345,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 463.5967959984555,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 461.9456519976666,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 484.0723119996255,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 623.8819310019608,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 621.7900369993004,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 617.9532700007258,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 577.5023200003488,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 693.126129997836,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 698.9429159984866,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 690.5516749975504,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 554.8718140016717,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 715.00855100021,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 717.836254996655,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 721.6316830017604,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 713.2144850002078,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 569.7188480007753,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 560.4753859988705,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 643.493135998142,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 550.1005730002362,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 710.5127920003724,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 692.9745039997215,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 604.7198800006299,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 653.2409979990916,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 576.8166899979406,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 658.4752290000324,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 728.4113970017643,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 593.3354539993161,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 624.1589989986096,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 643.9184250011749,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 708.0694949981989,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 605.6610230007209,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 550.4274320010154,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 703.5773660027189,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 743.4319519998098,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 606.5837259993714,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 595.2195210011269,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 572.0313810015796,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 561.9274700002279,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 496.58392800120055,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 557.908218997909,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 588.8788629999908,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 721.1670600008802,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 582.7674820029642,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 676.6031260012824,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 1040.7638889992086,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 905.8140020024439,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 1079.1457599989371,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 981.6987839985813,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 610.6473959989671,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 670.4665689976537,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 515.1207369999611,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 0.8435706009986461,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 118.543723408114,
+        "latency_ms": {
+          "p50": 30.14584600168746,
+          "p95": 52.85471499882988,
+          "p99": 63.867717999528395
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 52.19947100340505,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 51.23319999984233,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 50.02776300170808,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 52.85471499882988,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 46.64979899825994,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 47.099094997975044,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 44.89718799959519,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 41.44394399918383,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 52.92735900002299,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 51.28876399976434,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 49.67601899988949,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 48.44859700097004,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 70.47987699843361,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 61.26937199951499,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 63.147214001219254,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 63.867717999528395,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 36.74913799841306,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 37.939281999570085,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 38.01203100010753,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 46.28390799916815,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 44.874332001199946,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 37.726921000285074,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 38.81894299775013,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 41.33634300160338,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 35.56885099897045,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 38.78857200106722,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 35.73613299886347,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 38.98802099865861,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 44.64901100072893,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 31.64665199801675,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 30.604630999732763,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 26.984480002283817,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 34.26545999900554,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 36.79781400205684,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 36.385586001415504,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 38.60599600011483,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 31.846944999415427,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 32.713352997234324,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 31.21695000299951,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 26.046869999845512,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 27.134127001772868,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 23.773192002408905,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 24.497181999322493,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 27.051167999161407,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 25.219889997970313,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 23.442926998541225,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 25.246247998438776,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 29.335283001273638,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 29.63667800213443,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 30.377590002899524,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 29.416936999041354,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 30.899549998139264,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 27.91259299920057,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 23.82946700163302,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 24.4275769982778,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 23.90280100007658,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 30.14584600168746,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 25.856773001578404,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 34.17270799764083,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 35.302550000778865,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 36.00830700088409,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 38.065191998612136,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 38.61294799935422,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 37.64881700044498,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 38.54105099890148,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 36.61964300044929,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 39.50079499918502,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 34.30871899763588,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 25.244339001801563,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 26.378610000392655,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 23.316143997362815,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 23.14344000114943,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 22.130713001388358,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 20.406473999173613,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 22.251708000112558,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 23.7165639991872,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 23.854261999076698,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 22.516323999298038,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 22.49361299982411,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 21.012314999097725,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 21.988256001350237,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 21.344202999898698,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 21.196325000346405,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 20.891543001198443,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 20.836821000557393,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 19.814119001239305,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 21.090189002279658,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 23.70587999757845,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 24.506796999048674,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 23.021395998512162,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 23.844423001719406,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 23.137110001698602,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 23.861637000663904,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 23.446562001481652,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 26.60848400046234,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 25.122117000137223,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 24.552156999561703,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 24.606895000033546,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 21.24965599796269,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 24.143284997990122,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 18.304422999000963,
+    "full_content_verified": true,
+    "remote_retained": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "reference_artifacts": {
+    "directory": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-oin0o71z",
+    "bytes": 25165781,
+    "files": [
+      {
+        "path": "name/current/VERSION",
+        "bytes": 213,
+        "sha256": "7b3f609fdfc19120965f22c8ae2826d148cbe806f7a22103bd6fa1adf65b7456"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000",
+        "bytes": 399,
+        "sha256": "01765bcd5bd6dfd003ab87f287b427b242d87a733f139ded32b9860b26892938"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000.md5",
+        "bytes": 62,
+        "sha256": "f0decfcc1b65f5ac509ece94c1aacb92961fece775a386eda9ffdc122e836d17"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000001433",
+        "bytes": 12517,
+        "sha256": "74d6cb9da99d3d2668db93ead1f8b47376bd6940e52e82ef2983f09d5cca883c"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000001433.md5",
+        "bytes": 62,
+        "sha256": "73f44fb60ea40c33c0fd57b02ec72e21f457f68c62ac6f43e518aa028f046a02"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/VERSION",
+        "bytes": 140,
+        "sha256": "a6e2687100f20e2813cde30387c3387080083474c35fe6f6fbcbfb4bc311949b"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741825",
+        "bytes": 4096,
+        "sha256": "5ab775379b00e0ca28b6ee8c0b71b2e54307875de77c156356740d946a181be6"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741825_1001.meta",
+        "bytes": 39,
+        "sha256": "d258d113947559b9807c2a71d5979bd7fb075f4ec268d76a0e86314ae4194e71"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741826",
+        "bytes": 4096,
+        "sha256": "98fe0650dd5ac5b8be7bb2cd838891886147eef48d679bc986ea1d7a0e3ea33b"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741826_1002.meta",
+        "bytes": 39,
+        "sha256": "2234b6c433c59804eb258944961d493140b546142fb8018f5d66acaedfc20e61"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741827",
+        "bytes": 3845,
+        "sha256": "4eebebf4bae5d3dcf3442cd71d5ead4b3a1e5a6826376859c995240193a5ea65"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741827_1003.meta",
+        "bytes": 39,
+        "sha256": "91382b47b7b94077f27630ba4e8eff35edc87f132e36f140cd60d83f09d59c7e"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741828",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741828_1004.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741829",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741829_1005.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741830",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741830_1006.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741831",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741831_1007.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741832",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741832_1008.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741833",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741833_1009.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741834",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741834_1010.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741835",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741835_1011.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741836",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741836_1012.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741837",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741837_1013.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741838",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741838_1014.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741839",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741839_1015.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741840",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741840_1016.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741841",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741841_1017.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741842",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741842_1018.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741843",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741843_1019.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741844",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741844_1020.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741845",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741845_1021.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741846",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741846_1022.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741847",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741847_1023.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741848",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741848_1024.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741849",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741849_1025.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741850",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741850_1026.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741851",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741851_1027.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741852",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741852_1028.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741853",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741853_1029.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741854",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741854_1030.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741855",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741855_1031.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741856",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741856_1032.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741857",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741857_1033.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741858",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741858_1034.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741859",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741859_1035.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741860",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741860_1036.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741861",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741861_1037.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741862",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741862_1038.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741863",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741863_1039.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741864",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741864_1040.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741865",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741865_1041.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741866",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741866_1042.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741867",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741867_1043.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741868",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741868_1044.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741869",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741869_1045.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741870",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741870_1046.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741871",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741871_1047.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741872",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741872_1048.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741873",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741873_1049.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741874",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741874_1050.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741875",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741875_1051.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741876",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741876_1052.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741877",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741877_1053.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741878",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741878_1054.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741879",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741879_1055.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741880",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741880_1056.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741881",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741881_1057.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741882",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741882_1058.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741883",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741883_1059.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741884",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741884_1060.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741885",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741885_1061.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741886",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741886_1062.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741887",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741887_1063.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741888",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741888_1064.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741889",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741889_1065.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741890",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741890_1066.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741891",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741891_1067.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741892",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741892_1068.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741893",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741893_1069.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741894",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741894_1070.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741895",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741895_1071.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741896",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741896_1072.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741897",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741897_1073.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741898",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741898_1074.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741899",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741899_1075.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741900",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741900_1076.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741901",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741901_1077.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741902",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741902_1078.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741903",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741903_1079.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741904",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741904_1080.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741905",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741905_1081.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741906",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741906_1082.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741907",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741907_1083.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741908",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741908_1084.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741909",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741909_1085.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741910",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741910_1086.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741911",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741911_1087.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741912",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741912_1088.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741913",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741913_1089.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741914",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741914_1090.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741915",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741915_1091.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741916",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741916_1092.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741917",
+        "bytes": 262144,
+        "sha256": "207df320067dcda0129e15da40a0e3806c04804d01342a93fde3ef47fd1a86b9"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741917_1093.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741918",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741918_1094.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741919",
+        "bytes": 262144,
+        "sha256": "0df797ff8a1edc202e73327497a9fb389736c12275175a03ca8ea5b03111461c"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741919_1095.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741920",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741920_1096.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741921",
+        "bytes": 262144,
+        "sha256": "85d6226796bee94b6b4e268eff779197f058329c8bff052e491642f19d3cfb9d"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741921_1097.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741922",
+        "bytes": 262144,
+        "sha256": "59d6a820f6714d8c5cf16861190c2618085cda48805cf161a16f0a00de5d9345"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741922_1098.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741923_1099.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741924_1100.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741925_1101.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741926_1102.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741927_1103.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741928_1104.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741929_1105.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741930_1106.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741931_1107.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741932_1108.meta",
+        "bytes": 2055,
+        "sha256": "93ae89582aa4d846a9999a08be46093310665bea8a9521b49eb4bc1d84d2de15"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741933_1109.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741934_1110.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741935_1111.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741936_1112.meta",
+        "bytes": 2055,
+        "sha256": "e295eb6dd5870d2745e91eac0c28cffbdd17f173a71623b865d8dcb5d9acde35"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741937_1113.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741938_1114.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741939_1115.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741940_1116.meta",
+        "bytes": 2055,
+        "sha256": "76bea6ea5b98523caa362c3481b46388a178a82a704131180b13947f73682929"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741941_1117.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/BP-1427875485-127.0.1.1-1797497655883/current/finalized/subdir0/subdir0/blk_1073741942_1118.meta",
+        "bytes": 2055,
+        "sha256": "61813f3f36452abd2a2b0747c42c378d0de02723d649f426f2763e2fbb65fa12"
+      },
+      {
+        "path": "dn-0/current/VERSION",
+        "bytes": 229,
+        "sha256": "99791ceceba1d3117b82c4b9b77b0a04f040508753850b655a6323e27e5e4902"
+      }
+    ],
+    "migration_fixture": {
+      "hdfs_path": "/migration-fixture/known-12037.bin",
+      "local_path": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-oin0o71z/known-12037.bin",
+      "bytes": 12037,
+      "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22"
+    }
+  },
+  "migration_fixture": {
+    "hdfs_path": "/migration-fixture/known-12037.bin",
+    "local_path": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-oin0o71z/known-12037.bin",
+    "bytes": 12037,
+    "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22"
+  },
+  "exit_code": 0,
+  "owned_processes_stopped": true
+}

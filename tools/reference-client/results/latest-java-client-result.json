@@ -1,0 +1,172 @@
+{
+  "timestamp_utc": "2026-12-17T09:18:37.324177+00:00",
+  "java": "openjdk version \"21.0.11\" 2026-04-21 LTS\nOpenJDK Runtime Environment Temurin-21.0.11+10 (build 21.0.11+10-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.11+10 (build 21.0.11+10-LTS, mixed mode, sharing)",
+  "binary_sha256": {
+    "namenode": "515e4f5c13b8e366b55fcabaacd07ddfefe6f152026ec3d6b23f6e6f6edb1f5b",
+    "datanode": "a6abe5af4519112197b9c2a793c296bb3fd6831f6b849cca9d75751a31724e35"
+  },
+  "owned_pids": [
+    35532,
+    27784,
+    41692,
+    41652
+  ],
+  "replication": 3,
+  "datanodes": 3,
+  "harness_source_sha256": {
+    "run.py": "857698cde2ec68436bd771a7a32e486b4d03beed9771b63d1feaaa3f312cf3e8",
+    "ReferenceClient.java": "749707f05a6df48ad77e8dc43bf3a7fea845366a63a2910aa30d6f324e00a754",
+    "fetch.py": "6e4f8f20017420b500e6455dd46e1120aadc52b5247107a2f223ea4672873bd9"
+  },
+  "artifact_lock_sha256": "ded09616a972f1173d72039fb044fb21bb9d0a0211b6124a3c767a058bdfda2a",
+  "commands": [
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\namenode.exe",
+      "--bind",
+      "127.0.0.1:63882",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-5gx_ri_n\\nn",
+      "--allow-insecure-simple",
+      "--datanode",
+      "127.0.0.1:63883",
+      "--datanode",
+      "127.0.0.1:63884",
+      "--datanode",
+      "127.0.0.1:63885"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:63883",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-5gx_ri_n\\dn-63883",
+      "--namenode",
+      "127.0.0.1:63882",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple",
+      "--peer",
+      "127.0.0.1:63884",
+      "--peer",
+      "127.0.0.1:63885"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:63884",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-5gx_ri_n\\dn-63884",
+      "--namenode",
+      "127.0.0.1:63882",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple",
+      "--peer",
+      "127.0.0.1:63883",
+      "--peer",
+      "127.0.0.1:63885"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:63885",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-5gx_ri_n\\dn-63885",
+      "--namenode",
+      "127.0.0.1:63882",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple",
+      "--peer",
+      "127.0.0.1:63883",
+      "--peer",
+      "127.0.0.1:63884"
+    ]
+  ],
+  "java_exit_code": 0,
+  "cases": [
+    {
+      "case": "mkdirs",
+      "passed": true,
+      "detail": "/reference-3c07fa79-11dd-4a77-9959-a914cd7583af/source"
+    },
+    {
+      "case": "stat",
+      "passed": true,
+      "detail": "directory owner=hdfs permission=rwxr-xr-x"
+    },
+    {
+      "case": "listStatus",
+      "passed": true,
+      "detail": "one directory named source"
+    },
+    {
+      "case": "setPermission",
+      "passed": true,
+      "detail": "0700 persisted"
+    },
+    {
+      "case": "rename",
+      "passed": true,
+      "detail": "source absent; renamed directory present"
+    },
+    {
+      "case": "getContentSummary",
+      "passed": true,
+      "detail": "directories=2 files=0"
+    },
+    {
+      "case": "missingStat",
+      "passed": true,
+      "detail": "FileNotFoundException"
+    },
+    {
+      "case": "createEmpty",
+      "passed": true,
+      "detail": "official create/complete produced length 0; replication=3"
+    },
+    {
+      "case": "deleteFile",
+      "passed": true,
+      "detail": "file absent"
+    },
+    {
+      "case": "writeNonEmpty",
+      "passed": true,
+      "detail": "official write/close length=12037 blockSize=4096 replication=3"
+    },
+    {
+      "case": "readNonEmpty",
+      "passed": true,
+      "detail": "official readFully verified all 12037 bytes and EOF"
+    },
+    {
+      "case": "blockLocations",
+      "passed": true,
+      "detail": "three located blocks with 3 replicas each"
+    },
+    {
+      "case": "seekRead",
+      "passed": true,
+      "detail": "seek offset=3000 length=5000 verified across block boundaries"
+    },
+    {
+      "case": "deleteNonEmpty",
+      "passed": true,
+      "detail": "nonempty multiblock file absent"
+    },
+    {
+      "case": "deleteDirectory",
+      "passed": true,
+      "detail": "directory absent"
+    },
+    {
+      "case": "cleanupOwnNamespace",
+      "passed": true,
+      "detail": "own temporary namespace absent"
+    }
+  ],
+  "work": "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-5gx_ri_n",
+  "scope": "isolated loopback SIMPLE IPC metadata and multiblock DataTransfer; no TLS/Kerberos compatibility claim",
+  "owned_processes_stopped": true
+}

@@ -1,0 +1,24 @@
+[package]
+name = "hadoop-s3-connector"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+hadoop-client = { path = "../client" }
+hadoop-ipc = { path = "../ipc" }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+ring = "0.17"
+sha2 = "0.10"
+chrono = { version = "0.4", default-features = false, features = ["std", "clock"] }
+quick-xml = { version = "0.37", features = ["serialize"] }
+serde = { version = "1", features = ["derive"] }
+tempfile = "3"
+url = "2"
+[[bin]]
+name = "hdfs-s3"
+path = "src/main.rs"
+[lints]
+workspace = true

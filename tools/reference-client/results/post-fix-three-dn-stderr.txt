@@ -1,0 +1,18 @@
+[main] WARN org.apache.hadoop.util.Shell - Did not find winutils.exe: {}
+java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://cwiki.apache.org/confluence/display/HADOOP2/WindowsProblems
+	at org.apache.hadoop.util.Shell.fileNotFoundException(Shell.java:602)
+	at org.apache.hadoop.util.Shell.getHadoopHomeDir(Shell.java:623)
+	at org.apache.hadoop.util.Shell.getQualifiedBin(Shell.java:646)
+	at org.apache.hadoop.util.Shell.<clinit>(Shell.java:743)
+	at org.apache.hadoop.util.StringUtils.<clinit>(StringUtils.java:80)
+	at org.apache.hadoop.conf.Configuration.getBoolean(Configuration.java:1717)
+	at org.apache.hadoop.security.SecurityUtil.setConfigurationInternal(SecurityUtil.java:110)
+	at org.apache.hadoop.security.SecurityUtil.<clinit>(SecurityUtil.java:99)
+	at org.apache.hadoop.security.UserGroupInformation.initialize(UserGroupInformation.java:312)
+	at org.apache.hadoop.security.UserGroupInformation.setConfiguration(UserGroupInformation.java:366)
+	at ReferenceClient.main(ReferenceClient.java:43)
+Caused by: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset.
+	at org.apache.hadoop.util.Shell.checkHadoopHomeInner(Shell.java:522)
+	at org.apache.hadoop.util.Shell.checkHadoopHome(Shell.java:493)
+	at org.apache.hadoop.util.Shell.<clinit>(Shell.java:570)
+	... 7 more

@@ -1,0 +1,104 @@
+{
+  "timestamp_utc": "2026-12-17T05:47:11.579025+00:00",
+  "java": "java version \"17.0.3.1\" 2022-04-22 LTS\nJava(TM) SE Runtime Environment (build 17.0.3.1+2-LTS-6)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.3.1+2-LTS-6, mixed mode, sharing)",
+  "binary_sha256": {
+    "namenode": "680aea8a871cbc576e67c97a9bd685ed5694b830462a2b50d62b27a5a2c23983",
+    "datanode": "a490c592a1238e349d304e3962fede0d477cb6d8c84abeed266d83e5a011c721"
+  },
+  "owned_pids": [
+    8788,
+    37408
+  ],
+  "replication": 3,
+  "harness_source_sha256": {
+    "run.py": "838b7b762141db8e2823f4bff4009ae787f079812dd5da7179785e1a81c27ab4",
+    "ReferenceClient.java": "33195aa5d5758260fbbc329ab26998406ce0ac4c020d12f7b1512735f1e267c0",
+    "fetch.py": "e7a2723d231e587de12b6bfa01006a92806010778ff622279921dc494269935d"
+  },
+  "artifact_lock_sha256": "1db638c85e99d53bef33d491907ac2412465aabd6630c3a8def61b24287104ac",
+  "commands": [
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\namenode.exe",
+      "--bind",
+      "127.0.0.1:51353",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-wciv9q3w\\nn",
+      "--datanode",
+      "127.0.0.1:51354",
+      "--allow-insecure-simple"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:51354",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-wciv9q3w\\dn",
+      "--namenode",
+      "127.0.0.1:51353",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple"
+    ]
+  ],
+  "java_exit_code": 1,
+  "cases": [
+    {
+      "case": "mkdirs",
+      "passed": true,
+      "detail": "/reference-de123da5-5c0b-4799-bd5b-9629f24a4a18/source"
+    },
+    {
+      "case": "stat",
+      "passed": true,
+      "detail": "directory owner=hdfs permission=rwxr-xr-x"
+    },
+    {
+      "case": "listStatus",
+      "passed": true,
+      "detail": "one directory named source"
+    },
+    {
+      "case": "setPermission",
+      "passed": true,
+      "detail": "0700 persisted"
+    },
+    {
+      "case": "rename",
+      "passed": true,
+      "detail": "source absent; renamed directory present"
+    },
+    {
+      "case": "getContentSummary",
+      "passed": true,
+      "detail": "directories=2 files=0"
+    },
+    {
+      "case": "missingStat",
+      "passed": true,
+      "detail": "FileNotFoundException"
+    },
+    {
+      "case": "createEmpty",
+      "passed": false,
+      "detail": "org.apache.hadoop.ipc.RemoteException: insufficient datanodes"
+    },
+    {
+      "case": "deleteFile",
+      "passed": false,
+      "detail": "java.lang.Exception: delete returned false"
+    },
+    {
+      "case": "deleteDirectory",
+      "passed": true,
+      "detail": "directory absent"
+    },
+    {
+      "case": "cleanupOwnNamespace",
+      "passed": true,
+      "detail": "own temporary namespace absent"
+    }
+  ],
+  "work": "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-wciv9q3w",
+  "scope": "isolated loopback SIMPLE IPC metadata; no TLS/Kerberos compatibility claim",
+  "owned_processes_stopped": true
+}

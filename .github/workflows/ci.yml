@@ -1,0 +1,97 @@
+name: Native Rust CI
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.99.0
+        with:
+          components: clippy, rustfmt
+          targets: x86_64-unknown-linux-musl
+      - uses: Swatinem/rust-cache@v2
+      - name: Format
+        run: cargo fmt --all -- --check
+      - name: Clippy
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - name: Test
+        run: |
+          cargo test --locked --workspace
+          python3 -B tools/test_hdfs_compare.py
+          python3 -B tools/test_rpc_coverage.py
+          python3 -B -m unittest discover -s tools/reference-client -p test_reference_client.py
+          python3 -B tools/rpc-coverage.py --check-doc docs/rpc-coverage.md
+          for script in tools/*e2e.sh crates/jobs/tests/*regression.sh; do bash -n "$script"; done
+      - name: Build native executables
+        run: cargo build --locked --workspace --bins
+      - name: Validate source inventory and direct native dependencies
+        run: |
+          checks=()
+          for b in hadoop-config hdfs namenode datanode journalnode webhdfs yarn mapred fsimage-view hdfs-migrate hdfs-s3 compat-check distcp; do
+            checks+=(--native-binary "target/debug/$b")
+          done
+          cargo run --locked -p compat-check -- --dir compat/3.5.0 \
+            "${checks[@]}" \
+            --report target/compat-report.json
+      - name: Require full compatibility evidence for release tags
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: |
+          args=()
+          if test -f compat/3.5.0/evidence.jsonl; then args+=(--evidence compat/3.5.0/evidence.jsonl); fi
+          target/debug/compat-check --dir compat/3.5.0 --require-complete "${args[@]}" --report target/compat-release-report.json
+      - name: Build and verify static Linux bundle
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y musl-tools
+          CARGO_PROFILE_DEV_DEBUG=0 cargo build --locked --target x86_64-unknown-linux-musl --workspace --bins
+          python3 tools/package-linux.py target/x86_64-unknown-linux-musl/debug
+          export DIR="$PWD/target/x86_64-unknown-linux-musl/debug"
+          sh crates/jobs/tests/hdfs-regression.sh "$DIR"
+          bash tools/dn-crash-e2e.sh
+          bash tools/tls-e2e.sh
+          bash tools/quorum-e2e.sh
+          bash tools/auto-ha-e2e.sh
+          bash tools/pipeline-e2e.sh
+          bash tools/ec-e2e.sh
+          bash tools/encryption-e2e.sh
+          bash tools/cli-e2e.sh
+          bash tools/block-rotation-e2e.sh
+          bash tools/yarn-shuffle-e2e.sh
+          bash crates/jobs/tests/remote-regression.sh
+      - name: Build isolated runtime image
+        run: |
+          mkdir -p target/runtime-probe
+          cp target/x86_64-unknown-linux-musl/debug/{hadoop-config,hdfs,namenode,datanode,journalnode,webhdfs,yarn,mapred,fsimage-view,hdfs-migrate,hdfs-s3,compat-check,distcp} target/runtime-probe/
+          cat > target/runtime-probe/Dockerfile <<'DOCKERFILE'
+          FROM ubuntu:24.04
+          COPY hadoop-config hdfs namenode datanode journalnode webhdfs yarn mapred fsimage-view hdfs-migrate hdfs-s3 compat-check distcp /usr/local/bin/
+          USER 65534:65534
+          ENTRYPOINT ["/usr/local/bin/hadoop-config"]
+          DOCKERFILE
+          docker build --tag hadoop-rust-ci-runtime:local target/runtime-probe
+      - name: Verify image has no JVM and runs native CLI
+        run: |
+          cargo run --locked -p compat-check -- --docker-image hadoop-rust-ci-runtime:local \
+            --report target/compat-docker-report.json
+          docker run --rm --pull=never --network=none --read-only \
+            --cap-drop=ALL --security-opt=no-new-privileges:true \
+            hadoop-rust-ci-runtime:local --help
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-musl-development
+          path: target/hadoop-rust-*.tar.gz*
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: compatibility-validation
+          path: target/compat*-report.json
+          if-no-files-found: warn
+      - name: Remove runtime image
+        if: always()
+        run: docker image rm hadoop-rust-ci-runtime:local || true

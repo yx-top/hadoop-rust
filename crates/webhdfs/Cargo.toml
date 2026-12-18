@@ -1,0 +1,30 @@
+[package]
+name = "hadoop-webhdfs"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+hadoop-client = { path = "../client" }
+hadoop-ipc = { path = "../ipc" }
+hadoop-protocol = { path = "../protocol" }
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "tokio", "query"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal", "sync", "time"] }
+http-body-util = "0.1"
+serde_json = "1"
+serde = { version = "1", features = ["derive"] }
+serde_urlencoded = "0.7"
+percent-encoding = "2"
+prost = "0.14"
+tokio-rustls = { version = "0.26", default-features = false, features = ["ring"] }
+hyper-util = { version = "0.1", features = ["server", "http1", "tokio", "service"] }
+[dev-dependencies]
+hadoop-datanode = { path = "../datanode" }
+hadoop-namenode = { path = "../namenode" }
+tempfile = "3"
+[[bin]]
+name = "webhdfs"
+path = "src/bin/webhdfs.rs"
+
+[lints]
+workspace = true

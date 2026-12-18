@@ -1,0 +1,26 @@
+[package]
+name = "hadoop-client"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+hadoop-common = { path = "../common" }
+hadoop-ipc = { path = "../ipc" }
+hadoop-protocol = { path = "../protocol" }
+hadoop-datanode = { path = "../datanode" }
+prost = "0.14"
+thiserror = "2"
+base64 = "0.22"
+sha2 = "0.10"
+getrandom = "0.3"
+ring = "0.17"
+tempfile = "3"
+zeroize = "1"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+[[bin]]
+name = "hdfs"
+path = "src/bin/hdfs.rs"
+
+[lints]
+workspace = true

@@ -1,0 +1,62 @@
+{
+  "repository": "https://repo.maven.apache.org/maven2",
+  "verification": "verified HTTPS + official SHA-1; execution pinned by SHA-256",
+  "artifacts": [
+    {
+      "coordinate": "org.apache.hadoop:hadoop-client-api:3.5.0",
+      "file": "hadoop-client-api-3.5.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-client-api/3.5.0/hadoop-client-api-3.5.0.jar",
+      "sha1": "ea75bd5b918d328e1255ec6e2db2955f2c3f55f0",
+      "sha256": "cc59446ec9ebaceae56fdb8d8c21477766dc5d426325642151c796bec5c4e6b7",
+      "bytes": 19811352
+    },
+    {
+      "coordinate": "org.apache.hadoop:hadoop-client-runtime:3.5.0",
+      "file": "hadoop-client-runtime-3.5.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/apache/hadoop/hadoop-client-runtime/3.5.0/hadoop-client-runtime-3.5.0.jar",
+      "sha1": "f4e41b696b6e49be562df9df78f1e67659951870",
+      "sha256": "b7db3e60c5df1cd37c2995b3e0142e57487260706834e5325bbe0a5e683eedf1",
+      "bytes": 30082430
+    },
+    {
+      "coordinate": "org.xerial.snappy:snappy-java:1.1.10.4",
+      "file": "snappy-java-1.1.10.4.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/xerial/snappy/snappy-java/1.1.10.4/snappy-java-1.1.10.4.jar",
+      "sha1": "50d0390056017158bdc75c063efd5c2a898d5f0c",
+      "sha256": "55b30c94e5c4cc2d4b6976916098d0678a8a6cc7427fa8c875621bd94e731ac8",
+      "bytes": 2112099
+    },
+    {
+      "coordinate": "org.slf4j:slf4j-api:1.7.36",
+      "file": "slf4j-api-1.7.36.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar",
+      "sha1": "6c62681a2f655b49963a5983b8b0950a6120ae14",
+      "sha256": "d3ef575e3e4979678dc01bf1dcce51021493b4d11fb7f1be8ad982877c16a1c0",
+      "bytes": 41125
+    },
+    {
+      "coordinate": "commons-logging:commons-logging:1.3.0",
+      "file": "commons-logging-1.3.0.jar",
+      "url": "https://repo.maven.apache.org/maven2/commons-logging/commons-logging/1.3.0/commons-logging-1.3.0.jar",
+      "sha1": "f5e064b541f5c5fbc5e4fb49c4e8cd4eabb3afd6",
+      "sha256": "66d3c980470b99b0c511dad3dfc0ae7b265ec1fb144e96bc0253a8a175fd34d9",
+      "bytes": 70816
+    },
+    {
+      "coordinate": "com.google.code.findbugs:jsr305:3.0.2",
+      "file": "jsr305-3.0.2.jar",
+      "url": "https://repo.maven.apache.org/maven2/com/google/code/findbugs/jsr305/3.0.2/jsr305-3.0.2.jar",
+      "sha1": "25ea2e8b0c338a877313bd4672d3fe056ea78f0d",
+      "sha256": "766ad2a0783f2687962c8ad74ceecc38a28b9f72a2d085ee438b7813e928d0c7",
+      "bytes": 19936
+    },
+    {
+      "coordinate": "org.slf4j:slf4j-simple:1.7.36",
+      "file": "slf4j-simple-1.7.36.jar",
+      "url": "https://repo.maven.apache.org/maven2/org/slf4j/slf4j-simple/1.7.36/slf4j-simple-1.7.36.jar",
+      "sha1": "a41f9cfe6faafb2eb83a1c7dd2d0dfd844e2a936",
+      "sha256": "2f39bed943d624dfa8f4102d0571283a10870b6aa36f197a8a506f147010c10f",
+      "bytes": 15333
+    }
+  ]
+}

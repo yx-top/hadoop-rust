@@ -1,0 +1,433 @@
+{
+  "repository": "https://github.com/apache/hadoop",
+  "tag": "rel/release-3.5.0",
+  "commit": "dbcc7cd797100e6b32cd84f85b53a5193a5f9af0",
+  "status": "unassessed",
+  "sources": {
+    "FSProtos.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/FSProtos.proto",
+      "blob": "17bbcf8f487070ca07ab40471962b128aea569b9"
+    },
+    "GenericRefreshProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/GenericRefreshProtocol.proto",
+      "blob": "91d2e2e6c4c4eca6fa974d0350d81aac0b6b29ab"
+    },
+    "GetUserMappingsProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/GetUserMappingsProtocol.proto",
+      "blob": "bccb57dd868328973bd90c39ece96c9a85b4eb46"
+    },
+    "HAServiceProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/HAServiceProtocol.proto",
+      "blob": "d9c7d70c0e904825ebc0ce0089cbbc31097d3401"
+    },
+    "IpcConnectionContext.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/IpcConnectionContext.proto",
+      "blob": "d853cf3afb3ca20fd18ada9f89fce539bf5dda14"
+    },
+    "ProtobufRpcEngine.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/ProtobufRpcEngine.proto",
+      "blob": "8cace2d454ae93600fe9644cb0284567b1c800a4"
+    },
+    "ProtobufRpcEngine2.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/ProtobufRpcEngine2.proto",
+      "blob": "0e38070ab33fa6e581a56b4f3d7e983f0b7e1386"
+    },
+    "ProtocolInfo.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/ProtocolInfo.proto",
+      "blob": "77d883227e5febd99a110d896c196999bab1bf9d"
+    },
+    "RefreshAuthorizationPolicyProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/RefreshAuthorizationPolicyProtocol.proto",
+      "blob": "7bf69a70ef07f877add077674a0fb318f155c5e2"
+    },
+    "RefreshCallQueueProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/RefreshCallQueueProtocol.proto",
+      "blob": "138ede842d5549bad358c21e0704d3a4fc5061be"
+    },
+    "RefreshUserMappingsProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/RefreshUserMappingsProtocol.proto",
+      "blob": "a0f9e41b7082d199d2cd068ea5fb390f1144c6ea"
+    },
+    "RpcHeader.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/RpcHeader.proto",
+      "blob": "19bdc96726b0e694088229284727be1ff45365a3"
+    },
+    "Security.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/Security.proto",
+      "blob": "37dbf7f18a9c7d573aea6cfd1a98f46603b4c4d5"
+    },
+    "TraceAdmin.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/TraceAdmin.proto",
+      "blob": "390040cc9d15249ace90de83bd840ff77a288f11"
+    },
+    "ZKFCProtocol.proto": {
+      "path": "hadoop-common-project/hadoop-common/src/main/proto/ZKFCProtocol.proto",
+      "blob": "8f9d9f0d9e7f49cbd097e6d2d05553bdefed8662"
+    },
+    "core-default.xml": {
+      "path": "hadoop-common-project/hadoop-common/src/main/resources/core-default.xml",
+      "blob": "9859b8b94a4f84a280a236c7dedca34562f39c0a"
+    },
+    "ClientDatanodeProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/ClientDatanodeProtocol.proto",
+      "blob": "6c8d1c5fafb80a6a4e81fa9c4d385294af829a44"
+    },
+    "ClientNamenodeProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/ClientNamenodeProtocol.proto",
+      "blob": "18595dbcbef8692a3b77c44ef87cc5fbcb424853"
+    },
+    "ReconfigurationProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/ReconfigurationProtocol.proto",
+      "blob": "bad9f45cf62700e170aaf8c61511d1496bc7d0b8"
+    },
+    "acl.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/acl.proto",
+      "blob": "e9a8ccb75695296ed84c7f31cd4c59b2c44d3003"
+    },
+    "datatransfer.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/datatransfer.proto",
+      "blob": "5356cd69616997c59137138f1219889471be79d5"
+    },
+    "encryption.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/encryption.proto",
+      "blob": "d280947cf5a741a6de06588238501509b0ed12e1"
+    },
+    "erasurecoding.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/erasurecoding.proto",
+      "blob": "fd3618fe73175d9d252fdf0ed6747639018a97ad"
+    },
+    "hdfs.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/hdfs.proto",
+      "blob": "3d88702956c13a4842e646de50442b0d5de28513"
+    },
+    "inotify.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/inotify.proto",
+      "blob": "eb7a0c3549b08b41550c0acba03ac0f71609f67e"
+    },
+    "xattr.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/xattr.proto",
+      "blob": "a53aa86c16dc8949cab09a69776069b298d8c3f6"
+    },
+    "FederationProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-rbf/src/main/proto/FederationProtocol.proto",
+      "blob": "ee263c301ecd920c0d37a90480e4a1476c243d0c"
+    },
+    "RouterProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs-rbf/src/main/proto/RouterProtocol.proto",
+      "blob": "ea25d296b0b499ffc5c21c5afc434618b0d621f2"
+    },
+    "AliasMapProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/AliasMapProtocol.proto",
+      "blob": "8050f35454e2eb5b13efdc08229de33f8952f75a"
+    },
+    "DatanodeLifelineProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/DatanodeLifelineProtocol.proto",
+      "blob": "9e436ea9b4d6ac69baf4d0ba1fbd1098cfffa892"
+    },
+    "DatanodeProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/DatanodeProtocol.proto",
+      "blob": "c537ce3ae494ce45644d9be4a8863c74c975f88c"
+    },
+    "HAZKInfo.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/HAZKInfo.proto",
+      "blob": "ecff0e8bd8743a59c549bafb17843f804a3374bf"
+    },
+    "HdfsServer.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/HdfsServer.proto",
+      "blob": "e1488258692de06eae86e9ecb708424d1be4f968"
+    },
+    "InterDatanodeProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/InterDatanodeProtocol.proto",
+      "blob": "742fd82643df0318a060fc07c59251229239894d"
+    },
+    "InterQJournalProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/InterQJournalProtocol.proto",
+      "blob": "5510eeb7c4239c4d58f1e18d8e20144c517d0511"
+    },
+    "JournalProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/JournalProtocol.proto",
+      "blob": "bfbfc6fd3367b346cf94acc3ddf0da473dcb28d1"
+    },
+    "NamenodeProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/NamenodeProtocol.proto",
+      "blob": "edcbb69f495d196b1368fe7b31eab4b07f768860"
+    },
+    "QJournalProtocol.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/QJournalProtocol.proto",
+      "blob": "b0a5a19f8ec7ac543408368a6e7bb71449fcf2da"
+    },
+    "editlog.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/editlog.proto",
+      "blob": "22fd7437bb80f4bb5e9dc3d892593109ba461a78"
+    },
+    "fsimage.proto": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/fsimage.proto",
+      "blob": "2bdd302a1e4ef786f4d45d93c24bfe6a1d614f9c"
+    },
+    "hdfs-default.xml": {
+      "path": "hadoop-hdfs-project/hadoop-hdfs/src/main/resources/hdfs-default.xml",
+      "blob": "7d7e53773ff0758e1876a27575ef1a94a0250395"
+    },
+    "HSAdminRefreshProtocol.proto": {
+      "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-common/src/main/proto/HSAdminRefreshProtocol.proto",
+      "blob": "8e077adec4f8f1a1c748935eaf638ebc8de6bd07"
+    },
+    "MRClientProtocol.proto": {
+      "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-common/src/main/proto/MRClientProtocol.proto",
+      "blob": "1fb3004b54513a99c11d68c0a8291c61c69fa1fb"
+    },
+    "mr_protos.proto": {
+      "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-common/src/main/proto/mr_protos.proto",
+      "blob": "9a1f24568452c44e0c679068c50268e6781d3cf3"
+    },
+    "mr_service_protos.proto": {
+      "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-common/src/main/proto/mr_service_protos.proto",
+      "blob": "86bb8ca6bab087795232c9fce4432212ed41347d"
+    },
+    "mapred-default.xml": {
+      "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/src/main/resources/mapred-default.xml",
+      "blob": "066d80a89c4ebac51fa64ed5cefa12b7a2519c0c"
+    },
+    "ShuffleHandlerRecovery.proto": {
+      "path": "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-shuffle/src/main/proto/ShuffleHandlerRecovery.proto",
+      "blob": "a3129f3e3b72b5e41af7b5ac29433be8383e7add"
+    },
+    "YarnCsiAdaptor.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/YarnCsiAdaptor.proto",
+      "blob": "2e954ddd1394ed5b8493da1f182dcdbd3fa79db5"
+    },
+    "application_history_client.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/application_history_client.proto",
+      "blob": "46ae36d71efeae6a8126146425d16c6f1462af36"
+    },
+    "applicationclient_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/applicationclient_protocol.proto",
+      "blob": "96c83c8a48362d05bc70a2ae76fd9ee0fb31a56e"
+    },
+    "applicationmaster_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/applicationmaster_protocol.proto",
+      "blob": "9c3cea55a5cf5ce3bae0c75f1ec36506725bb53e"
+    },
+    "client_SCM_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/client_SCM_protocol.proto",
+      "blob": "487b43424bfaa09471ea581f1f9afa98e3fcc19b"
+    },
+    "containermanagement_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/containermanagement_protocol.proto",
+      "blob": "ab7de8d2b067dca0200b771a64d2d91a7e45828a"
+    },
+    "SCM_Admin_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/server/SCM_Admin_protocol.proto",
+      "blob": "dad34812bc4549e54b4575a1d1f5a977c2373d75"
+    },
+    "application_history_server.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/server/application_history_server.proto",
+      "blob": "4827dbc75ed99e37559afa134ae5a40e66573c8b"
+    },
+    "resourcemanager_administration_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/server/resourcemanager_administration_protocol.proto",
+      "blob": "b1094bc0c492a1194e08842f2db26adb9bcd076b"
+    },
+    "yarn_server_resourcemanager_service_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/server/yarn_server_resourcemanager_service_protos.proto",
+      "blob": "37c27c9e200215727a2c4ddc9450a19ef9fc3fb3"
+    },
+    "yarn_csi_adaptor.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/yarn_csi_adaptor.proto",
+      "blob": "8ddc17eba6508626382930e073cd43e82ee96f22"
+    },
+    "yarn_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/yarn_protos.proto",
+      "blob": "0a61130cb2bb86368a1d4e087aedd4fce7f7d634"
+    },
+    "yarn_service_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/yarn_service_protos.proto",
+      "blob": "8838b86f3fb928e96b50aecf0a31f374a49f679e"
+    },
+    "ClientAMProtocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-services/hadoop-yarn-services-core/src/main/proto/ClientAMProtocol.proto",
+      "blob": "0a84517d7c129831f8e86def719c1718e2cf8571"
+    },
+    "yarn_security_token.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-common/src/main/proto/yarn_security_token.proto",
+      "blob": "29bc236e2682240907277c6a6cc365d08af48a58"
+    },
+    "yarn-default.xml": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-common/src/main/resources/yarn-default.xml",
+      "blob": "f836adaf35887939764e4f81de7359f0af525b3e"
+    },
+    "csi.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-csi/src/main/proto/csi.proto",
+      "blob": "e9301bc6bc9697e9f836e878d79a3d7f891aead2"
+    },
+    "yarn_server_timelineserver_recovery.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-applicationhistoryservice/src/main/proto/yarn_server_timelineserver_recovery.proto",
+      "blob": "b53e65ca939752a9239b4048123384604614ec79"
+    },
+    "ResourceTracker.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/ResourceTracker.proto",
+      "blob": "896a8d257aa2e3fb50fea0f509f625dcb33fb346"
+    },
+    "SCMUploader.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/SCMUploader.proto",
+      "blob": "b90e01bd8ed1427c72e2ea49aaa8948cdc475efd"
+    },
+    "collectornodemanager_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/collectornodemanager_protocol.proto",
+      "blob": "416cb381b95e28294881e031844f29be48bd81bb"
+    },
+    "distributed_scheduling_am_protocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/distributed_scheduling_am_protocol.proto",
+      "blob": "83d1fb2bcfc65ef81e9357f182690093353be2a3"
+    },
+    "yarn_server_common_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/yarn_server_common_protos.proto",
+      "blob": "ea8df4fb800dcba9fce2433e53bf9436da7ddbdd"
+    },
+    "yarn_server_common_service_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/yarn_server_common_service_protos.proto",
+      "blob": "c643179888efe18b95bc6ec83f570d2d4ee9a298"
+    },
+    "yarn_server_federation_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/src/main/proto/yarn_server_federation_protos.proto",
+      "blob": "5664a23ebf68e24d83c10497c104a04b2b01a636"
+    },
+    "LocalizationProtocol.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-nodemanager/src/main/proto/LocalizationProtocol.proto",
+      "blob": "cf55f78ed2cb6c2e2cc9130e3f9191676e6dce69"
+    },
+    "yarn_server_nodemanager_recovery.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-nodemanager/src/main/proto/yarn_server_nodemanager_recovery.proto",
+      "blob": "11b5988682f1052ef0f29f66a75007c6e9825526"
+    },
+    "yarn_server_nodemanager_service_protos.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-nodemanager/src/main/proto/yarn_server_nodemanager_service_protos.proto",
+      "blob": "1ba8438d6bd96b074ddfa11459a27f05f74a2f33"
+    },
+    "yarn_server_resourcemanager_recovery.proto": {
+      "path": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-resourcemanager/src/main/proto/yarn_server_resourcemanager_recovery.proto",
+      "blob": "2d1cf1c5a53ec059cec7795151056f35d4d74e82"
+    }
+  },
+  "pom_files": {
+    "hadoop-assemblies/pom.xml": "8d0df42c090363e27953bd5792ba1a66d7ff91f2",
+    "hadoop-build-tools/pom.xml": "b724815cf536ad03a7dd0f8eb1d7aefebf9a6f5d",
+    "hadoop-client-modules/hadoop-client-api/pom.xml": "bded5dc6b3e8cc35b6dc3ab97a78f1ebb7f60b75",
+    "hadoop-client-modules/hadoop-client-check-invariants/pom.xml": "05185950a719065eabd751a1d3ef6b0ffd072c6d",
+    "hadoop-client-modules/hadoop-client-check-test-invariants/pom.xml": "a69b3d63c7f37bdcad5799803f12979a2567d027",
+    "hadoop-client-modules/hadoop-client-integration-tests/pom.xml": "e76b8323ffb203e506a0e85aa55dd73478777a55",
+    "hadoop-client-modules/hadoop-client-minicluster/pom.xml": "7c38fb0f93a3e5bf18615af3ecf6fd392f42f7ae",
+    "hadoop-client-modules/hadoop-client-runtime/pom.xml": "afa05079c83631c0c28732c2153864cea7e9ce5a",
+    "hadoop-client-modules/hadoop-client/pom.xml": "517dece9f6fae1ee171ee3003477156d392da601",
+    "hadoop-client-modules/pom.xml": "0714dd2dabf281de0df5e398b4f4ea92084b2f45",
+    "hadoop-cloud-storage-project/hadoop-cloud-storage-dist/pom.xml": "9f7834e89b61054fa61b49dfc7f317b865031b53",
+    "hadoop-cloud-storage-project/hadoop-cloud-storage/pom.xml": "8eec8ac20e085e960ffb9f10995241927801de63",
+    "hadoop-cloud-storage-project/hadoop-cos/pom.xml": "a8207966c9c1e809d3e8f607af78b1b01762125b",
+    "hadoop-cloud-storage-project/hadoop-gcp/pom.xml": "24e3e3c40423d713fa0a842c4f8c7bffc4281dae",
+    "hadoop-cloud-storage-project/hadoop-huaweicloud/pom.xml": "5d7405eb3f5ef127f99d8f408085f78e80407868",
+    "hadoop-cloud-storage-project/hadoop-tos/pom.xml": "e019b01d592de4e958d3ef1e45342d0bcb867933",
+    "hadoop-cloud-storage-project/pom.xml": "c4867c5ea2c3d412e0b683eb781195c46be71342",
+    "hadoop-common-project/hadoop-annotations/pom.xml": "e9aca9be04c2aed271086841657926f890586db5",
+    "hadoop-common-project/hadoop-auth-examples/pom.xml": "71d5aec88d67228fb14106a326cd55f6ee67d0ef",
+    "hadoop-common-project/hadoop-auth/pom.xml": "43e2ff2a2f0c7e29227b53eef73cff3e4aa4942f",
+    "hadoop-common-project/hadoop-common/pom.xml": "c96e2ada652523c29a66f765bebfcc75ed8a5615",
+    "hadoop-common-project/hadoop-kms/pom.xml": "8b0f70bd05a70681413564aa58156e4e38a6040c",
+    "hadoop-common-project/hadoop-minikdc/pom.xml": "5f5476fbfa2d17802d6bc8a74455b4459608238c",
+    "hadoop-common-project/hadoop-nfs/pom.xml": "eeded430cbaa67d167b01c381f7860a300272e8c",
+    "hadoop-common-project/hadoop-registry/pom.xml": "41a2e9d4581d1d806f7255521b6e90b5d8315736",
+    "hadoop-common-project/pom.xml": "f382b907ae95afdf9ffb384bf1c1cd109a4f33cc",
+    "hadoop-dist/pom.xml": "ea55b3b7a64caecf5e81b2bb39c829aa2a5b5246",
+    "hadoop-hdfs-project/hadoop-hdfs-client/pom.xml": "ff8af9b7bc4992112829dd2507bae4a12a260555",
+    "hadoop-hdfs-project/hadoop-hdfs-httpfs/pom.xml": "135bd08037d85cdbe4e484250014e4d3e700427b",
+    "hadoop-hdfs-project/hadoop-hdfs-native-client/pom.xml": "9823d89df15f28fc23befe9384407ff0ca1f683b",
+    "hadoop-hdfs-project/hadoop-hdfs-nfs/pom.xml": "b848eacce773fc96a84fe5d59ee6842f9746e9af",
+    "hadoop-hdfs-project/hadoop-hdfs-rbf/pom.xml": "cc68446eebaa050f91eddb33cee7e2642d5e2bbd",
+    "hadoop-hdfs-project/hadoop-hdfs/pom.xml": "02ea7c6096f7c80870ae81adea02c5aee7b93a07",
+    "hadoop-hdfs-project/pom.xml": "de837344cb99df07149031f60571fdd717c02792",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-app/pom.xml": "92bfdb7b2bc1d2b2940c8c4b30c04147085774c6",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-common/pom.xml": "fad3ce6d9cc90fe4fb658a491ecbcaf9046c9610",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-core/pom.xml": "32fbe1974556a72dd7caecc13c4219f997f2aace",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs-plugins/pom.xml": "e92267a5fc8875886c318fccc8447895148ea39e",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-hs/pom.xml": "1e69b8f90e002e83f6ef232ed7ca362b8a684401",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-jobclient/pom.xml": "463e36ea7fa744d132b122db8837ddd5540a2a78",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-nativetask/pom.xml": "c239f4c83e9090637bac192af2f5542486dac594",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-shuffle/pom.xml": "530b3e105ec6db2af55dd1d1381c305636a02e9a",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/hadoop-mapreduce-client-uploader/pom.xml": "b5f1818fe7a55a71dcadff6b5a15f03ba731f3e0",
+    "hadoop-mapreduce-project/hadoop-mapreduce-client/pom.xml": "6ac71b41e8f95f94690faf8135df79a6f6995b78",
+    "hadoop-mapreduce-project/hadoop-mapreduce-examples/pom.xml": "424b657a0fdca0da4d626757adc1e18d86edbfbe",
+    "hadoop-mapreduce-project/pom.xml": "1b8440119ffdc4e889595ccada9d61906e50aa4e",
+    "hadoop-maven-plugins/pom.xml": "f12638ce6dde851c9e971b8c2417a8483b9c0ccf",
+    "hadoop-minicluster/pom.xml": "8dae039fbd45966141ac3e0bb441d9c2ca289a1e",
+    "hadoop-project-dist/pom.xml": "daf88add8a1f46a0683113fc895065f1dc992591",
+    "hadoop-project/pom.xml": "4b9c22319cbedaac98eaa11a316ccf3781f8cbb6",
+    "hadoop-tools/hadoop-aliyun/pom.xml": "0773f1a3073be6a4cebb3e1fa6d7f52b2b05292c",
+    "hadoop-tools/hadoop-archive-logs/pom.xml": "e64640f8192fe11362457922717071c96018df08",
+    "hadoop-tools/hadoop-archives/pom.xml": "dc422863820fe62f18774f6d1a7668e917474db8",
+    "hadoop-tools/hadoop-aws/pom.xml": "ef71bc4db52dd2305c65a2b9c491ce99da0f590d",
+    "hadoop-tools/hadoop-azure-datalake/pom.xml": "6b0a0d30cb2406299d96e9f24056a5f0e13d0e0d",
+    "hadoop-tools/hadoop-azure/pom.xml": "faebca898145f44131796fd2a23c258159cbc58c",
+    "hadoop-tools/hadoop-benchmark/pom.xml": "b9a17a13253f8102c550c277d20499062882a8ed",
+    "hadoop-tools/hadoop-compat-bench/pom.xml": "e5f9edc4b856bef6f6cc9a61f9efcdfc289f6f77",
+    "hadoop-tools/hadoop-datajoin/pom.xml": "1e40b316910afbae1cc88202eee73e5e585024e3",
+    "hadoop-tools/hadoop-distcp/pom.xml": "5fda37d46e0abcd36e19fc4b1824f4df96a4d244",
+    "hadoop-tools/hadoop-dynamometer/hadoop-dynamometer-blockgen/pom.xml": "b2acb9e033b08c30dea236bc9ed24f27f1f162f3",
+    "hadoop-tools/hadoop-dynamometer/hadoop-dynamometer-dist/pom.xml": "f1ec5918468d7db4eb7e303b9c347a8bdd19bcba",
+    "hadoop-tools/hadoop-dynamometer/hadoop-dynamometer-infra/pom.xml": "540c02266de0ea41e382a78b6f866526088d0605",
+    "hadoop-tools/hadoop-dynamometer/hadoop-dynamometer-workload/pom.xml": "0b1b0c7621487456ac7469f933d50b09d759b79a",
+    "hadoop-tools/hadoop-dynamometer/pom.xml": "5228e6ac00d2b755ee3ec750338dd7ec6e138262",
+    "hadoop-tools/hadoop-extras/pom.xml": "894b5331966b49e188804b8d92bf15fc033b6407",
+    "hadoop-tools/hadoop-federation-balance/pom.xml": "76c17a0e0f147a809f94550efcb3601bd787b196",
+    "hadoop-tools/hadoop-fs2img/pom.xml": "7cb184def5807a0c284ccd0b3f36845558cce7a2",
+    "hadoop-tools/hadoop-gridmix/pom.xml": "50d210ecc63539b6e830baae4cb4c5c592abb3d6",
+    "hadoop-tools/hadoop-kafka/pom.xml": "5422a4b5e5cbf3b8be02500e871f76e09d21ab8c",
+    "hadoop-tools/hadoop-openstack/pom.xml": "2c52283569551610f62040d3741c037f8ae2e7e5",
+    "hadoop-tools/hadoop-pipes/pom.xml": "424f59351c73fb990c5193757933f9bd086487b7",
+    "hadoop-tools/hadoop-resourceestimator/pom.xml": "55d8e6ddbcf7f2089fa40d1f2f0478e392a09ac8",
+    "hadoop-tools/hadoop-rumen/pom.xml": "522ac95a03dc8047e32f4740fa2b1ad16f9d1c8a",
+    "hadoop-tools/hadoop-sls/pom.xml": "8eb76c31aeb5dfa5fc041ceac38cff48d486a4c7",
+    "hadoop-tools/hadoop-streaming/pom.xml": "8d886dadb168c69513739d2580db17f63eed46e1",
+    "hadoop-tools/hadoop-tools-dist/pom.xml": "4a875598f5318885ac529375f9ca367f21db15ec",
+    "hadoop-tools/pom.xml": "a28ced12531bf835b22fbdf16df3a4155af9416e",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/pom.xml": "97d20d00385e6e1a35182f069a22fccbc6fd1bf6",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-catalog/hadoop-yarn-applications-catalog-docker/pom.xml": "1de4443d20826c86575babb0a20ed71e4fe2a61e",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-catalog/hadoop-yarn-applications-catalog-webapp/pom.xml": "eef8124dae08bb921038fb7b0de700ec26002f31",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-catalog/pom.xml": "706064837dd72fc886dee500ff7f6759a64cd697",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-distributedshell/pom.xml": "7abb2053fd6fb9a50f4d440097a767c3fbbc25a7",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-mawo/hadoop-yarn-applications-mawo-core/pom.xml": "a73c859eda503f37d2c81fcb86fc54bf4fb8f1ad",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-mawo/pom.xml": "c38a41ea5a17872a26eb364a5ebf665a0a86e150",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-applications-unmanaged-am-launcher/pom.xml": "087a8eba3068900c0a50971f90041757fe70cec9",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-services/hadoop-yarn-services-api/pom.xml": "8a3730e459c6485193af7eed4c712dd65973fe80",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-services/hadoop-yarn-services-core/pom.xml": "2f82a1002463e20e62785b5a87be1aaa349fd201",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/hadoop-yarn-services/pom.xml": "e436672dc97ed17e76ffd5a77287bcc660bcf271",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-applications/pom.xml": "5fa4683c26e1c1fb7c02b39f954b7bfbf08052e1",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-capacity-scheduler-ui/pom.xml": "34a20e42bfcbcb4323e076d42f0fb0a05614b532",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-client/pom.xml": "03ca11847be9d321879ea84078a4a5890891f6d0",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-common/pom.xml": "856c73ecb216424045b0431e7b601a1e907383f4",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-csi/pom.xml": "b1bc3da1b590ffcda92ce21509744bf515d68ba4",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-registry/pom.xml": "dc0dfdd7b0f8024ff0e16431194c76efd1862d7c",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-applicationhistoryservice/pom.xml": "c080972c78735f3a2cfeb2f83c87271c60ab4098",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-common/pom.xml": "12dc4ad879dd5628fdeca1a458f07d71acaaf7a6",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-globalpolicygenerator/pom.xml": "02d04c6b7fb33d50439fdb8306a164037d67a463",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-nodemanager/pom.xml": "f4cfb943f51397fe537ae1bf6ed233d8446841d4",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-resourcemanager/pom.xml": "0a614ea0d13e4a96b54a4b2ec5eeab5919cb596b",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-router/pom.xml": "d0bb5faa7d711b0472f9da217f57750a74266098",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-sharedcachemanager/pom.xml": "69df2cd3c0bcbd83accf79609e6a52cdc237ec5b",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-tests/pom.xml": "2fe5a841e7d975915fa21818d5d9acd74f6077af",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timeline-pluginstorage/pom.xml": "cd87955c7df5e352caea6df7a5b643cd9457bc6c",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-documentstore/pom.xml": "08d91c0da45213525b4a7aac4134583f40b905c8",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-hbase-tests/pom.xml": "98e783cc642727c27d2e091089469fd2c9fe62cb",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-hbase/hadoop-yarn-server-timelineservice-hbase-client/pom.xml": "c323b0f7d7fe9af77435e42a650bed829219028c",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-hbase/hadoop-yarn-server-timelineservice-hbase-common/pom.xml": "5e31d3b4cb19ff6172d9ef35a3ad210dc30f65d0",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-hbase/hadoop-yarn-server-timelineservice-hbase-server/hadoop-yarn-server-timelineservice-hbase-server-2/pom.xml": "7b5922f61e4af51cc19c7946ba6d095ae840c7e7",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-hbase/hadoop-yarn-server-timelineservice-hbase-server/pom.xml": "f9f899d3f23000896d60044da0bd8c4579252590",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice-hbase/pom.xml": "eeee2f06f97491b436493bee9fc499623bb09990",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-timelineservice/pom.xml": "d5f91635f88567c3e62c759f0e5000f545dd7d12",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/hadoop-yarn-server-web-proxy/pom.xml": "105720e413e56e56c1cb7394f3fc54edcbfacf95",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-server/pom.xml": "18a07382fa8594aa11a9955f1a4ee22362ebfc91",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-site/pom.xml": "8bbc3ee4534cf373531ec1ff71fa1c75a964102b",
+    "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-ui/pom.xml": "79d123231819141facef6eac0da42265624bd4d7",
+    "hadoop-yarn-project/hadoop-yarn/pom.xml": "bdbc21eebee99fcb82cf95b2b90276bf7a5c5ecf",
+    "hadoop-yarn-project/pom.xml": "68c76c6c1ccb77f8552aabc894c7c4aa9808241e",
+    "pom.xml": "bb9fb62180d6f5c6c4e082bac724eefbd332565c"
+  }
+}

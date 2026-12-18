@@ -1,0 +1,15 @@
+{
+  "hadoop": "3.5.0",
+  "image": "fsimage_0000000000000000029",
+  "source_image_sha256": "29c18f797a363f5ba6a755fa6f77aca986612b4a83c1898842df115d9c871f39",
+  "bytes": 12037,
+  "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22",
+  "replicas_read_independently": 3,
+  "acl_mask_default_acl_and_binary_xattr_verified": true,
+  "binaries": {
+    "namenode": "eca4d723792133562f66ab9e7ca94ff875d12f0004fc399323ba600cf1f8338f",
+    "datanode": "4edf1be82caa45a7f1712154254db31ebdb08e6c78b538eca6636dab865c80ee",
+    "hdfs": "3539d747590817eb1e242f31d60d1c422a9a753364d0609840af4a6d509ec01c"
+  },
+  "status": "passed"
+}

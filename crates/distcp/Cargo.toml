@@ -1,0 +1,24 @@
+[package]
+name = "hadoop-distcp"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+[dependencies]
+hadoop-client = { path = "../client" }
+hadoop-protocol = { path = "../protocol" }
+hadoop-datanode = { path = "../datanode" }
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+sha2 = "0.10"
+getrandom = "0.3"
+tempfile = "3"
+percent-encoding = "2"
+[dev-dependencies]
+hadoop-namenode = { path = "../namenode" }
+hadoop-ipc = { path = "../ipc" }
+[[bin]]
+name = "distcp"
+path = "src/main.rs"
+[lints]
+workspace = true

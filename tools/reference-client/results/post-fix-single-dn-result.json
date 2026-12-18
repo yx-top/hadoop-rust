@@ -1,0 +1,130 @@
+{
+  "timestamp_utc": "2026-12-17T05:52:27.078733+00:00",
+  "java": "java version \"17.0.3.1\" 2022-04-22 LTS\nJava(TM) SE Runtime Environment (build 17.0.3.1+2-LTS-6)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.3.1+2-LTS-6, mixed mode, sharing)",
+  "binary_sha256": {
+    "namenode": "8c419b7cce39a9d015ef8ef970012bc618562e348812e2eb51fce2c3f7213072",
+    "datanode": "8d22867d04987ae149e4818660e2dff47c69210431960b1a2b551e297f304c29"
+  },
+  "owned_pids": [
+    23392,
+    14408
+  ],
+  "replication": 1,
+  "datanodes": 1,
+  "harness_source_sha256": {
+    "run.py": "857698cde2ec68436bd771a7a32e486b4d03beed9771b63d1feaaa3f312cf3e8",
+    "ReferenceClient.java": "749707f05a6df48ad77e8dc43bf3a7fea845366a63a2910aa30d6f324e00a754",
+    "fetch.py": "6e4f8f20017420b500e6455dd46e1120aadc52b5247107a2f223ea4672873bd9"
+  },
+  "artifact_lock_sha256": "ded09616a972f1173d72039fb044fb21bb9d0a0211b6124a3c767a058bdfda2a",
+  "commands": [
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\namenode.exe",
+      "--bind",
+      "127.0.0.1:61145",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-4bl6w4ar\\nn",
+      "--allow-insecure-simple",
+      "--datanode",
+      "127.0.0.1:61146"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:61146",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-4bl6w4ar\\dn-61146",
+      "--namenode",
+      "127.0.0.1:61145",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple"
+    ]
+  ],
+  "java_exit_code": 0,
+  "cases": [
+    {
+      "case": "mkdirs",
+      "passed": true,
+      "detail": "/reference-bf67c5dd-b58c-49e5-8b84-a89b237737d9/source"
+    },
+    {
+      "case": "stat",
+      "passed": true,
+      "detail": "directory owner=hdfs permission=rwxr-xr-x"
+    },
+    {
+      "case": "listStatus",
+      "passed": true,
+      "detail": "one directory named source"
+    },
+    {
+      "case": "setPermission",
+      "passed": true,
+      "detail": "0700 persisted"
+    },
+    {
+      "case": "rename",
+      "passed": true,
+      "detail": "source absent; renamed directory present"
+    },
+    {
+      "case": "getContentSummary",
+      "passed": true,
+      "detail": "directories=2 files=0"
+    },
+    {
+      "case": "missingStat",
+      "passed": true,
+      "detail": "FileNotFoundException"
+    },
+    {
+      "case": "createEmpty",
+      "passed": true,
+      "detail": "official create/complete produced length 0; replication=1"
+    },
+    {
+      "case": "deleteFile",
+      "passed": true,
+      "detail": "file absent"
+    },
+    {
+      "case": "writeNonEmpty",
+      "passed": true,
+      "detail": "official write/close length=12037 blockSize=4096 replication=1"
+    },
+    {
+      "case": "readNonEmpty",
+      "passed": true,
+      "detail": "official readFully verified all 12037 bytes and EOF"
+    },
+    {
+      "case": "blockLocations",
+      "passed": true,
+      "detail": "three located blocks with 1 replicas each"
+    },
+    {
+      "case": "seekRead",
+      "passed": true,
+      "detail": "seek offset=3000 length=5000 verified across block boundaries"
+    },
+    {
+      "case": "deleteNonEmpty",
+      "passed": true,
+      "detail": "nonempty multiblock file absent"
+    },
+    {
+      "case": "deleteDirectory",
+      "passed": true,
+      "detail": "directory absent"
+    },
+    {
+      "case": "cleanupOwnNamespace",
+      "passed": true,
+      "detail": "own temporary namespace absent"
+    }
+  ],
+  "work": "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-4bl6w4ar",
+  "scope": "isolated loopback SIMPLE IPC metadata and multiblock DataTransfer; no TLS/Kerberos compatibility claim",
+  "owned_processes_stopped": true
+}

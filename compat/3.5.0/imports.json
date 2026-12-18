@@ -1,0 +1,85 @@
+{
+  "commit": "dbcc7cd797100e6b32cd84f85b53a5193a5f9af0",
+  "schemas": {
+    "crates/fsimage/proto/fsimage.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/fsimage.proto",
+      "blob": "2bdd302a1e4ef786f4d45d93c24bfe6a1d614f9c"
+    },
+    "crates/journal/proto/QJournalProtocol.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/QJournalProtocol.proto",
+      "blob": "b0a5a19f8ec7ac543408368a6e7bb71449fcf2da"
+    },
+    "crates/protocol/proto/acl.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/acl.proto",
+      "blob": "e9a8ccb75695296ed84c7f31cd4c59b2c44d3003"
+    },
+    "crates/protocol/proto/ClientNamenodeProtocol.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/ClientNamenodeProtocol.proto",
+      "blob": "18595dbcbef8692a3b77c44ef87cc5fbcb424853"
+    },
+    "crates/protocol/proto/DatanodeProtocol.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/DatanodeProtocol.proto",
+      "blob": "c537ce3ae494ce45644d9be4a8863c74c975f88c"
+    },
+    "crates/protocol/proto/encryption.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/encryption.proto",
+      "blob": "d280947cf5a741a6de06588238501509b0ed12e1"
+    },
+    "crates/protocol/proto/erasurecoding.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/erasurecoding.proto",
+      "blob": "fd3618fe73175d9d252fdf0ed6747639018a97ad"
+    },
+    "crates/protocol/proto/HAServiceProtocol.proto": {
+      "upstream": "hadoop-common-project/hadoop-common/src/main/proto/HAServiceProtocol.proto",
+      "blob": "d9c7d70c0e904825ebc0ce0089cbbc31097d3401"
+    },
+    "crates/protocol/proto/hdfs.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/hdfs.proto",
+      "blob": "3d88702956c13a4842e646de50442b0d5de28513"
+    },
+    "crates/protocol/proto/HdfsServer.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs/src/main/proto/HdfsServer.proto",
+      "blob": "e1488258692de06eae86e9ecb708424d1be4f968"
+    },
+    "crates/protocol/proto/inotify.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/inotify.proto",
+      "blob": "eb7a0c3549b08b41550c0acba03ac0f71609f67e"
+    },
+    "crates/protocol/proto/Security.proto": {
+      "upstream": "hadoop-common-project/hadoop-common/src/main/proto/Security.proto",
+      "blob": "37dbf7f18a9c7d573aea6cfd1a98f46603b4c4d5"
+    },
+    "crates/protocol/proto/xattr.proto": {
+      "upstream": "hadoop-hdfs-project/hadoop-hdfs-client/src/main/proto/xattr.proto",
+      "blob": "a53aa86c16dc8949cab09a69776069b298d8c3f6"
+    },
+    "crates/jobs/proto/applicationmaster_protocol.proto": {
+      "upstream": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/applicationmaster_protocol.proto",
+      "blob": "9c3cea55a5cf5ce3bae0c75f1ec36506725bb53e"
+    },
+    "crates/jobs/proto/applicationclient_protocol.proto": {
+      "upstream": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/applicationclient_protocol.proto",
+      "blob": "96c83c8a48362d05bc70a2ae76fd9ee0fb31a56e"
+    },
+    "crates/jobs/proto/containermanagement_protocol.proto": {
+      "upstream": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/containermanagement_protocol.proto",
+      "blob": "ab7de8d2b067dca0200b771a64d2d91a7e45828a"
+    },
+    "crates/jobs/proto/yarn_service_protos.proto": {
+      "upstream": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/yarn_service_protos.proto",
+      "blob": "8838b86f3fb928e96b50aecf0a31f374a49f679e"
+    },
+    "crates/jobs/proto/yarn_protos.proto": {
+      "upstream": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-api/src/main/proto/yarn_protos.proto",
+      "blob": "0a61130cb2bb86368a1d4e087aedd4fce7f7d634"
+    },
+    "crates/jobs/proto/yarn_security_token.proto": {
+      "upstream": "hadoop-yarn-project/hadoop-yarn/hadoop-yarn-common/src/main/proto/yarn_security_token.proto",
+      "blob": "29bc236e2682240907277c6a6cc365d08af48a58"
+    },
+    "crates/jobs/proto/Security.proto": {
+      "upstream": "hadoop-common-project/hadoop-common/src/main/proto/Security.proto",
+      "blob": "37dbf7f18a9c7d573aea6cfd1a98f46603b4c4d5"
+    }
+  }
+}

@@ -1,0 +1,455 @@
+{
+  "timestamp_utc": "2026-12-17T08:47:18.874439+00:00",
+  "work": "/tmp/hadoop-reference-runs/server-compare-swtgj_n0",
+  "java_home": "/tmp/hadoop-reference-jre",
+  "artifact_lock_sha256": "6a0fde99ec1aa26a6e507c71908b970f6c1874c762577787ae7626726c1a779e",
+  "server_source_sha256": "6ecff5880af8ad3f3d0c867a42af28af03c355f2c1087aa037298226e64b8d3d",
+  "compiler_exit_code": 0,
+  "scope": "official Hadoop3.5.0 server loopback-only; same Rust CLI both endpoints; SIMPLE isolated test only",
+  "server_class_sha256": "0c32c47722865383b233fa04940b68ad60a69ed09ee3f3ef63c098b049d54b18",
+  "server_command": [
+    "/tmp/hadoop-reference-jre/bin/java",
+    "-Xms128m",
+    "-Xmx1g",
+    "-Djava.net.preferIPv4Stack=true",
+    "-cp",
+    "/tmp/hadoop-reference-runs/server-compare-swtgj_n0/classes:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/aopalliance-repackaged-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/audience-annotations-0.12.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/avro-1.11.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/bcprov-jdk18on-1.82.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-cli-1.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-codec-1.15.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-collections4-4.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-compress-1.26.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-configuration2-2.10.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-daemon-1.0.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-io-2.16.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-lang3-3.18.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-logging-1.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-math3-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-net-3.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-text-1.14.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-client-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-framework-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-recipes-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/dnsjava-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/failureaccess-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/gson-2.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/guava-33.4.8-jre.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-annotations-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-auth-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-common-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-client-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-guava-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-protobuf_3_25-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-api-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-locator-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-utils-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpclient-4.5.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpcore-4.4.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/istack-commons-runtime-3.0.12.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/j2objc-annotations-3.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-annotations-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-core-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-databind-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-1.2.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-api-1.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.annotation-api-1.3.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.inject-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet-api-4.0.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet.jsp-api-2.3.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.validation-api-2.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.ws.rs-api-2.1.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.xml.bind-api-2.3.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javassist-3.30.2-GA.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javax.servlet-api-3.1.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jaxb-runtime-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-client-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-common-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-core-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-hk2-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-server-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-http-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-io-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-security-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-server-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-servlet-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-ajax-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-webapp-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-xml-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsch-0.1.55.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jspecify-1.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsr305-3.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-core-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-crypto-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-asn1-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-config-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-pkix-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/leveldbjni-all-1.8.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/metrics-core-3.2.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-all-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-buffer-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-haproxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http2-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-memcache-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-mqtt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-redis-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-smtp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-socks-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-stomp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-xml-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-proxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-ssl-ocsp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-classes-macos-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-kqueue-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-riscv64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-unix-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-rxtx-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-sctp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-udt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/nimbus-jose-jwt-10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/osgi-resource-locator-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/re2j-1.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/reload4j-1.2.22.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-api-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-simple-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/snappy-java-1.1.10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/stax2-api-4.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/txw2-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/woodstox-core-5.4.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-3.8.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-jute-3.8.6.jar",
+    "ReferenceServer",
+    "/tmp/hadoop-reference-runs/server-compare-swtgj_n0/server"
+  ],
+  "server": {
+    "namenode": "127.0.0.1:42167",
+    "datanodes": 3,
+    "hadoop": "3.5.0",
+    "loopback_only": true
+  },
+  "native_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "1",
+    "--bytes",
+    "16384",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "1",
+    "--replication",
+    "3",
+    "--payload-seed",
+    "hadoop-3.5.0-server-comparison-v1",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-swtgj_n0/native-load.json"
+  ],
+  "native_load_exit_code": 0,
+  "native_load": {
+    "timestamp_utc": "2026-12-17T08:47:53.413097+00:00",
+    "mode": "owned-loopback",
+    "samples_per_phase": 1,
+    "concurrency": 1,
+    "bytes_per_file": 16384,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "c79e122462cc05f4f2192a707d0fdcce49fb1ccee9e510ead5cf94c38fb76c7c",
+    "remote_prefix": "/native-load-ca742b03e45346b79cc7b5097664cebe",
+    "work_dir": "/tmp/native-load-alx407yh",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "2b2454d518eff88a3f21c6c2f8890001002cbe85cccc86bcad89c358f9cce91c",
+    "binary_sha256": {
+      "namenode": "d5fb39209605144eebf73300e483f47312a45a564862e4ff87619ab7f060431e",
+      "datanode": "87caa43fc9a6d11d0d400733bb406ba6883d54398bd421a2780702c1ed486b7f",
+      "hdfs": "9a342a9e73e3582b991e24f8a633ad1764d1909aadb4a9fa89de982e050384a0"
+    },
+    "namenode": "127.0.0.1:44245",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:44245",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/namenode",
+        "--bind",
+        "127.0.0.1:44245",
+        "--data-dir",
+        "/tmp/native-load-alx407yh/nn",
+        "--allow-insecure-simple",
+        "--datanode",
+        "127.0.0.1:41455",
+        "--datanode",
+        "127.0.0.1:45579",
+        "--datanode",
+        "127.0.0.1:44877"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:41455",
+        "--data-dir",
+        "/tmp/native-load-alx407yh/dn-41455",
+        "--namenode",
+        "127.0.0.1:44245",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:45579",
+        "--peer",
+        "127.0.0.1:44877"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:45579",
+        "--data-dir",
+        "/tmp/native-load-alx407yh/dn-45579",
+        "--namenode",
+        "127.0.0.1:44245",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:41455",
+        "--peer",
+        "127.0.0.1:44877"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:44877",
+        "--data-dir",
+        "/tmp/native-load-alx407yh/dn-44877",
+        "--namenode",
+        "127.0.0.1:44245",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:41455",
+        "--peer",
+        "127.0.0.1:45579"
+      ]
+    ],
+    "owned_pids": [
+      12660,
+      12661,
+      12666,
+      12670
+    ],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-ca742b03e45346b79cc7b5097664cebe/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 16384,
+        "read_sha256": "c79e122462cc05f4f2192a707d0fdcce49fb1ccee9e510ead5cf94c38fb76c7c",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 1,
+        "successful": 1,
+        "failed": 0,
+        "wall_seconds": 0.4621515430008003,
+        "logical_bytes": 16384,
+        "logical_mib_per_second": 0.0338092563719363,
+        "latency_ms": {
+          "p50": 449.7146809990227,
+          "p95": 449.7146809990227,
+          "p99": 449.7146809990227
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 449.7146809990227,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 1,
+        "successful": 1,
+        "failed": 0,
+        "wall_seconds": 0.07304807100081234,
+        "logical_bytes": 16384,
+        "logical_mib_per_second": 0.21390024111418685,
+        "latency_ms": {
+          "p50": 72.11087399991811,
+          "p95": 72.11087399991811,
+          "p99": 72.11087399991811
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 72.11087399991811,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 0.535263991998363,
+    "full_content_verified": true,
+    "remote_cleanup_ok": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "official_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "1",
+    "--bytes",
+    "16384",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "1",
+    "--replication",
+    "3",
+    "--payload-seed",
+    "hadoop-3.5.0-server-comparison-v1",
+    "--namenode",
+    "127.0.0.1:42167",
+    "--keep-remote",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-swtgj_n0/official-load.json"
+  ],
+  "official_load_exit_code": 0,
+  "official_load": {
+    "timestamp_utc": "2026-12-17T08:47:56.012891+00:00",
+    "mode": "existing",
+    "samples_per_phase": 1,
+    "concurrency": 1,
+    "bytes_per_file": 16384,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "c79e122462cc05f4f2192a707d0fdcce49fb1ccee9e510ead5cf94c38fb76c7c",
+    "remote_prefix": "/native-load-805bfb549e5b472696a6ab4b61dd8240",
+    "work_dir": "/tmp/native-load-t2uwzroy",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "2b2454d518eff88a3f21c6c2f8890001002cbe85cccc86bcad89c358f9cce91c",
+    "namenode": "127.0.0.1:42167",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:42167",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [],
+    "owned_pids": [],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-805bfb549e5b472696a6ab4b61dd8240/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 16384,
+        "read_sha256": "c79e122462cc05f4f2192a707d0fdcce49fb1ccee9e510ead5cf94c38fb76c7c",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 1,
+        "successful": 1,
+        "failed": 0,
+        "wall_seconds": 0.39172227500239387,
+        "logical_bytes": 16384,
+        "logical_mib_per_second": 0.03988795378027587,
+        "latency_ms": {
+          "p50": 380.1401579985395,
+          "p95": 380.1401579985395,
+          "p99": 380.1401579985395
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 380.1401579985395,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 1,
+        "successful": 1,
+        "failed": 0,
+        "wall_seconds": 0.09600711400344153,
+        "logical_bytes": 16384,
+        "logical_mib_per_second": 0.1627483563295101,
+        "latency_ms": {
+          "p50": 95.12926200113725,
+          "p95": 95.12926200113725,
+          "p99": 95.12926200113725
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 95.12926200113725,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 0.48779214400201454,
+    "full_content_verified": true,
+    "remote_retained": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "reference_artifacts": {
+    "directory": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-swtgj_n0",
+    "bytes": 47983,
+    "files": [
+      {
+        "path": "name/current/VERSION",
+        "bytes": 213,
+        "sha256": "8573d58316a57952869b33a219652efe6d0a1c8d23118a99cdbe8ff20ee09df7"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000",
+        "bytes": 399,
+        "sha256": "5de485238bf8ce111769bf48a7884ab72c08c2d6be5e22ba762f52fedd50bfb4"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000.md5",
+        "bytes": 62,
+        "sha256": "dd85033203dcb562da9efa186c62c8e7c357afb5b11d4a01039a749f9dfa738c"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000029",
+        "bytes": 948,
+        "sha256": "29c18f797a363f5ba6a755fa6f77aca986612b4a83c1898842df115d9c871f39"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000029.md5",
+        "bytes": 62,
+        "sha256": "b5d348bfc22fb78ab71b2cd7eac99feb8f2a6776643d61c9a3cd1279c1d72852"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/VERSION",
+        "bytes": 140,
+        "sha256": "f34c98ba67c55ef9e4e0e444ee91080bd220df98875630aba1f8f84bbc12564b"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741825",
+        "bytes": 4096,
+        "sha256": "5ab775379b00e0ca28b6ee8c0b71b2e54307875de77c156356740d946a181be6"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741825_1001.meta",
+        "bytes": 39,
+        "sha256": "d258d113947559b9807c2a71d5979bd7fb075f4ec268d76a0e86314ae4194e71"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741826",
+        "bytes": 4096,
+        "sha256": "98fe0650dd5ac5b8be7bb2cd838891886147eef48d679bc986ea1d7a0e3ea33b"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741826_1002.meta",
+        "bytes": 39,
+        "sha256": "2234b6c433c59804eb258944961d493140b546142fb8018f5d66acaedfc20e61"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741827",
+        "bytes": 3845,
+        "sha256": "4eebebf4bae5d3dcf3442cd71d5ead4b3a1e5a6826376859c995240193a5ea65"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741827_1003.meta",
+        "bytes": 39,
+        "sha256": "91382b47b7b94077f27630ba4e8eff35edc87f132e36f140cd60d83f09d59c7e"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741828",
+        "bytes": 16384,
+        "sha256": "c79e122462cc05f4f2192a707d0fdcce49fb1ccee9e510ead5cf94c38fb76c7c"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741828_1004.meta",
+        "bytes": 135,
+        "sha256": "deae5be0c5adb4eddea11e19607dd5c9156efca2a4bf300c10e3abd4ec933137"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741829",
+        "bytes": 16384,
+        "sha256": "c79e122462cc05f4f2192a707d0fdcce49fb1ccee9e510ead5cf94c38fb76c7c"
+      },
+      {
+        "path": "dn-0/current/BP-123276597-127.0.1.1-1797497245045/current/finalized/subdir0/subdir0/blk_1073741829_1005.meta",
+        "bytes": 135,
+        "sha256": "deae5be0c5adb4eddea11e19607dd5c9156efca2a4bf300c10e3abd4ec933137"
+      },
+      {
+        "path": "dn-0/current/VERSION",
+        "bytes": 229,
+        "sha256": "24e6e116aae9ec7be2c50dda19d88606119b9ea7d84952692c628b935fb22f8a"
+      },
+      {
+        "path": "dn-1/current/BP-123276597-127.0.1.1-1797497245045/current/VERSION",
+        "bytes": 140,
+        "sha256": "f34c98ba67c55ef9e4e0e444ee91080bd220df98875630aba1f8f84bbc12564b"
+      },
+      {
+        "path": "dn-1/current/VERSION",
+        "bytes": 229,
+        "sha256": "f9113023620a688a2279750aaac15e69586d0f140d53da093aff4bdcde2b1516"
+      },
+      {
+        "path": "dn-2/current/BP-123276597-127.0.1.1-1797497245045/current/VERSION",
+        "bytes": 140,
+        "sha256": "d3732a500f2c00b3a6c598e2556dbac88cfb5270e15dd0659849541b71276179"
+      },
+      {
+        "path": "dn-2/current/VERSION",
+        "bytes": 229,
+        "sha256": "1cdd7b70804f3fbd3d9fa4ae66275f53531c8bc2dfbcd16ce68d0168ee60a442"
+      }
+    ],
+    "migration_fixture": {
+      "hdfs_path": "/migration-fixture/known-12037.bin",
+      "local_path": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-swtgj_n0/known-12037.bin",
+      "bytes": 12037,
+      "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22"
+    }
+  },
+  "migration_fixture": {
+    "hdfs_path": "/migration-fixture/known-12037.bin",
+    "local_path": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-swtgj_n0/known-12037.bin",
+    "bytes": 12037,
+    "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22"
+  },
+  "exit_code": 0,
+  "owned_processes_stopped": true
+}

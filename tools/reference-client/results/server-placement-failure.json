@@ -1,0 +1,3849 @@
+{
+  "timestamp_utc": "2026-12-17T08:39:04.809676+00:00",
+  "work": "/tmp/hadoop-reference-runs/server-compare-82l1isc7",
+  "java_home": "/tmp/hadoop-reference-jre",
+  "artifact_lock_sha256": "6a0fde99ec1aa26a6e507c71908b970f6c1874c762577787ae7626726c1a779e",
+  "server_source_sha256": "fccf6ac29c2178bc3a6a48660807277c92386a79176da0419b3efadefae8170c",
+  "compiler_exit_code": 0,
+  "scope": "official Hadoop3.5.0 server loopback-only; same Rust CLI both endpoints; SIMPLE isolated test only",
+  "server_class_sha256": "46813395b7b9bc4b03aad1015fe2b6fa4040ddb6eb753c9dbc2703ceb4de2951",
+  "server_command": [
+    "/tmp/hadoop-reference-jre/bin/java",
+    "-Xms128m",
+    "-Xmx1g",
+    "-Djava.net.preferIPv4Stack=true",
+    "-cp",
+    "/tmp/hadoop-reference-runs/server-compare-82l1isc7/classes:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/aopalliance-repackaged-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/audience-annotations-0.12.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/avro-1.11.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/bcprov-jdk18on-1.82.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-cli-1.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-codec-1.15.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-collections4-4.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-compress-1.26.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-configuration2-2.10.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-daemon-1.0.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-io-2.16.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-lang3-3.18.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-logging-1.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-math3-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-net-3.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-text-1.14.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-client-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-framework-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-recipes-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/dnsjava-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/failureaccess-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/gson-2.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/guava-33.4.8-jre.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-annotations-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-auth-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-common-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-client-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-guava-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-protobuf_3_25-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-api-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-locator-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-utils-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpclient-4.5.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpcore-4.4.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/istack-commons-runtime-3.0.12.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/j2objc-annotations-3.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-annotations-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-core-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-databind-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-1.2.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-api-1.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.annotation-api-1.3.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.inject-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet-api-4.0.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet.jsp-api-2.3.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.validation-api-2.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.ws.rs-api-2.1.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.xml.bind-api-2.3.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javassist-3.30.2-GA.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javax.servlet-api-3.1.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jaxb-runtime-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-client-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-common-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-core-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-hk2-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-server-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-http-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-io-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-security-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-server-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-servlet-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-ajax-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-webapp-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-xml-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsch-0.1.55.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jspecify-1.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsr305-3.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-core-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-crypto-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-asn1-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-config-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-pkix-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/leveldbjni-all-1.8.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/metrics-core-3.2.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-all-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-buffer-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-haproxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http2-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-memcache-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-mqtt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-redis-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-smtp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-socks-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-stomp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-xml-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-proxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-ssl-ocsp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-classes-macos-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-kqueue-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-riscv64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-unix-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-rxtx-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-sctp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-udt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/nimbus-jose-jwt-10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/osgi-resource-locator-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/re2j-1.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/reload4j-1.2.22.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-api-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-simple-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/snappy-java-1.1.10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/stax2-api-4.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/txw2-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/woodstox-core-5.4.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-3.8.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-jute-3.8.6.jar",
+    "ReferenceServer",
+    "/tmp/hadoop-reference-runs/server-compare-82l1isc7/server"
+  ],
+  "server": {
+    "namenode": "127.0.0.1:46153",
+    "datanodes": 3,
+    "hadoop": "3.5.0",
+    "loopback_only": true
+  },
+  "native_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "100",
+    "--bytes",
+    "1048576",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "4",
+    "--replication",
+    "3",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-82l1isc7/native-load.json"
+  ],
+  "native_load_exit_code": 0,
+  "native_load": {
+    "timestamp_utc": "2026-12-17T08:39:22.047117+00:00",
+    "mode": "owned-loopback",
+    "samples_per_phase": 100,
+    "concurrency": 4,
+    "bytes_per_file": 1048576,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "3e661aba725d657bde5823c1d75bf8a125e2686da67628ff77321f16d14ed535",
+    "remote_prefix": "/native-load-c295addc282246aeb4d75a627118db6d",
+    "work_dir": "/tmp/native-load-_3ytif47",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "3d4dde81a2c35cdbc9b240b8c97949fdc39ed8402da64ea6f2d6c2ba38682066",
+    "binary_sha256": {
+      "namenode": "d5fb39209605144eebf73300e483f47312a45a564862e4ff87619ab7f060431e",
+      "datanode": "87caa43fc9a6d11d0d400733bb406ba6883d54398bd421a2780702c1ed486b7f",
+      "hdfs": "9a342a9e73e3582b991e24f8a633ad1764d1909aadb4a9fa89de982e050384a0"
+    },
+    "namenode": "127.0.0.1:41541",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:41541",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/namenode",
+        "--bind",
+        "127.0.0.1:41541",
+        "--data-dir",
+        "/tmp/native-load-_3ytif47/nn",
+        "--allow-insecure-simple",
+        "--datanode",
+        "127.0.0.1:53073",
+        "--datanode",
+        "127.0.0.1:33243",
+        "--datanode",
+        "127.0.0.1:58409"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:53073",
+        "--data-dir",
+        "/tmp/native-load-_3ytif47/dn-53073",
+        "--namenode",
+        "127.0.0.1:41541",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:33243",
+        "--peer",
+        "127.0.0.1:58409"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:33243",
+        "--data-dir",
+        "/tmp/native-load-_3ytif47/dn-33243",
+        "--namenode",
+        "127.0.0.1:41541",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:53073",
+        "--peer",
+        "127.0.0.1:58409"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:58409",
+        "--data-dir",
+        "/tmp/native-load-_3ytif47/dn-58409",
+        "--namenode",
+        "127.0.0.1:41541",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:53073",
+        "--peer",
+        "127.0.0.1:33243"
+      ]
+    ],
+    "owned_pids": [
+      5279,
+      5280,
+      5285,
+      5289
+    ],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-c295addc282246aeb4d75a627118db6d/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 1048576,
+        "read_sha256": "3e661aba725d657bde5823c1d75bf8a125e2686da67628ff77321f16d14ed535",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 29.693772099002672,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 3.3677095542657147,
+        "latency_ms": {
+          "p50": 1170.584993000375,
+          "p95": 1450.257562999468,
+          "p99": 1491.3797640001576
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 942.2764980008651,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 966.0604550008429,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 929.9159810034325,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 945.3699590012548,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 1036.337082998216,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 1064.3854800000554,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 1025.4114329982258,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 1065.889678997337,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 1047.4223499986692,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 1018.4627550006553,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 1044.2616440013808,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 1012.8054119995795,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 1055.473678999988,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 1078.1635489984183,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 1063.6839090002468,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 1043.245498000033,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 1064.5084619973204,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 1005.9843569979421,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 1052.6542160005192,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 1042.392662999191,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 1028.2324340005289,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 1020.0676640015445,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 1041.2042579991976,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 1067.1004979994905,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 1166.1156769987429,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 1210.1911539975845,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 1199.3156220014498,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 1145.1110870002594,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 1181.3539720023982,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 1136.020969999663,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 1143.3630879982957,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 1184.5480640004098,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 967.5544519996038,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 972.4549829988973,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 990.9709160019702,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 966.7527279998467,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 1048.1567210008507,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 1090.8450030001404,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 1104.1472379984043,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 1133.6462469989783,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 1136.8430909969902,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 1198.481752002408,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 1168.3048000013514,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 1183.0300059991714,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 1270.1157510018675,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 1297.9594330026885,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 1300.3549429995473,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 1291.7606459996023,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 1482.3038979993726,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 1491.3797640001576,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 1536.1870970009477,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 1429.8184699982812,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 1195.3969300011522,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 1325.0651140006084,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 1298.6206190034864,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 1348.3830719997059,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 1233.0253679974703,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 1113.6833939999633,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 1086.7148979996273,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 1094.5554030004132,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 1299.7081939975033,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 1265.5722269992111,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 1277.7069100011431,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 1286.297287002526,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 1372.2765099992102,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 1429.8132600015379,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 1451.4825609985564,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 1450.257562999468,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 1346.9574429982458,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 1325.2914539989433,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 1398.6357120011235,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 1477.2704260030878,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 1371.3623100011318,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 1376.5325419990404,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 1299.3904350005323,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 1225.8727359985642,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 1171.9674399973883,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 1233.4351429999515,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 1251.6023249991122,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 1226.02524100148,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 1196.994286001427,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 1150.2282580004248,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 1182.9608510015532,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 1117.4183020011696,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 1303.812240003026,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 1352.7519529998244,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 1355.668849999347,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 1347.103211999638,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 1204.6076210026513,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 1182.1001349999278,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 1154.589597001177,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 1188.0175030019018,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 1077.7844589974848,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 1076.9729769999685,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 1143.1787619985698,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 1140.0319389977085,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 1170.584993000375,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 1233.1089840008644,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 1206.3171779991535,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 1166.443062997132,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 0.5947033559968986,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 168.1510605104463,
+        "latency_ms": {
+          "p50": 20.660816997406073,
+          "p95": 33.55267100050696,
+          "p99": 64.1537449992029
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 64.1537449992029,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 51.75115000020014,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 51.836276001267834,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 74.30069299880415,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 37.183929001912475,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 33.02587600046536,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 31.678633000410628,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 29.45569300209172,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 22.94291200087173,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 33.55267100050696,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 28.449462999560637,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 20.685993000370217,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 26.468566997209564,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 25.8115340002405,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 28.215442998771323,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 22.046011999918846,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 30.76242499810178,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 26.883280002948595,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 24.844437997671776,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 26.19421200142824,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 24.370242001168663,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 19.266412000433775,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 20.041379000758752,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 18.897738998930436,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 19.715425001777476,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 20.600634001311846,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 22.128998996777227,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 22.66066199808847,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 20.660816997406073,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 20.324156997958198,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 20.185168999887537,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 21.103159000631422,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 20.907932997943135,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 27.12891199917067,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 24.781785999948625,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 24.127457003487507,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 23.828109002351994,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 22.546988999238238,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 20.936127999448217,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 25.777708997338777,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 31.559470000502188,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 31.806341001356486,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 31.718924001324922,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 21.582787001534598,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 23.088042999006575,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 20.97125599902938,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 19.64317500096513,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 22.69234400228015,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 20.350675000372576,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 24.318403000506805,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 24.99567700215266,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 24.862750000465894,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 22.042918997613015,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 19.7783410003467,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 19.991825000033714,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 20.636829001887236,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 19.607622998591978,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 18.754841999907512,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 17.117195999162504,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 17.996721999224974,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 20.903720000205794,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 17.95698100249865,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 17.18545300172991,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 19.345368000358576,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 17.117011000664206,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 17.912228002387565,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 17.382418998749927,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 17.772576000425033,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 22.76260000144248,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 21.89426800032379,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 22.29423999961,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 18.278055998962373,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 17.394915001204936,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 17.94812899970566,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 16.79141400018125,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 17.740351002430543,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 18.81633800076088,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 17.137491999164922,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 17.332152998278616,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 17.530355999042513,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 18.572659999335883,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 17.409071999281878,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 17.869636001705658,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 20.37063500029035,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 20.109176002733875,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 20.857563002209645,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 18.217449000076158,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 21.325235997210257,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 17.79784699829179,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 17.80507099829265,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 21.748915998614393,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 19.038937000004807,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 18.076784999720985,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 19.849478998366976,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 15.805243001523195,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 18.211618000350427,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 16.89351499953773,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 19.092549999186303,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 18.61243699750048,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 20.632995998312254,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 30.288699365002685,
+    "full_content_verified": true,
+    "remote_cleanup_ok": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "official_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "100",
+    "--bytes",
+    "1048576",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "4",
+    "--replication",
+    "3",
+    "--namenode",
+    "127.0.0.1:46153",
+    "--keep-remote",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-82l1isc7/official-load.json"
+  ],
+  "official_load_exit_code": 1,
+  "official_load": {
+    "timestamp_utc": "2026-12-17T08:39:53.693979+00:00",
+    "mode": "existing",
+    "samples_per_phase": 100,
+    "concurrency": 4,
+    "bytes_per_file": 1048576,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "b5f2462faf25fdf1f94d8c638623d7f79858b65cfe5b40a1f429c7618a072f99",
+    "remote_prefix": "/native-load-f9f216e8eb4d4f25a8515d4e1327d843",
+    "work_dir": "/tmp/native-load-2rlgfk6q",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "3d4dde81a2c35cdbc9b240b8c97949fdc39ed8402da64ea6f2d6c2ba38682066",
+    "namenode": "127.0.0.1:46153",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:46153",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [],
+    "owned_pids": [],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-f9f216e8eb4d4f25a8515d4e1327d843/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 1048576,
+        "read_sha256": "b5f2462faf25fdf1f94d8c638623d7f79858b65cfe5b40a1f429c7618a072f99",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 100,
+        "successful": 81,
+        "failed": 19,
+        "wall_seconds": 9.185971759001404,
+        "logical_bytes": 84934656,
+        "logical_mib_per_second": 8.817793274906107,
+        "latency_ms": {
+          "p50": 432.56278400076553,
+          "p95": 525.5982710004901,
+          "p99": 560.2767549971759
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 320.24050999825704,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 1,
+            "latency_ms": 320.8496820006985,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 2,
+            "latency_ms": 320.1700029967469,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 3,
+            "latency_ms": 525.5982710004901,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 126.27894600154832,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 5,
+            "latency_ms": 15.888335001363885,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 6,
+            "latency_ms": 12.959585001226515,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 7,
+            "latency_ms": 106.11561800033087,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 8,
+            "latency_ms": 103.8217409986828,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 9,
+            "latency_ms": 131.17218400293496,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 10,
+            "latency_ms": 137.41759700133116,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 11,
+            "latency_ms": 131.93161000162945,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 12,
+            "latency_ms": 15.710944000602467,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 13,
+            "latency_ms": 16.2711759985541,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 14,
+            "latency_ms": 124.35794699922553,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 15,
+            "latency_ms": 12.714461001451127,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 16,
+            "latency_ms": 525.7701009977609,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 15.090337001311127,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 18,
+            "latency_ms": 15.77030899716192,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 19,
+            "latency_ms": 15.257822000421584,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 20,
+            "latency_ms": 108.05765699842595,
+            "ok": false,
+            "error": "exit=1; content_match=True; ingMethod(ClientNamenodeProtocolProtos.java)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:631)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:599)\n\tat org.apache.hadoop.ipc.ProtobufRpcEngine2$Server$ProtoBufRpcInvoker.call(ProtobufRpcEngine2.java:583)\n\tat org.apache.hadoop.ipc.RPC$Server.call(RPC.java:1228)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1312)\n\tat org.apache.hadoop.ipc.Server$RpcCall.run(Server.java:1227)\n\tat java.base/java.security.AccessController.doPrivileged(Unknown Source)\n\tat java.base/javax.security.auth.Subject.doAs(Unknown Source)\n\tat org.apache.hadoop.security.authentication.util.SubjectUtil.doAs(SubjectUtil.java:328)\n\tat org.apache.hadoop.security.UserGroupInformation.doAs(UserGroupInformation.java:1958)\n\tat org.apache.hadoop.ipc.Server$Handler.work(Server.java:3279)\n\tat org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)\n\n"
+          },
+          {
+            "index": 21,
+            "latency_ms": 497.5960629999463,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 495.09953600136214,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 468.3189269999275,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 560.2767549971759,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 554.0799910013448,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 556.9486460008193,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 448.7672949981061,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 508.4424509987002,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 488.0208999966271,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 501.1688599988702,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 456.78696599861723,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 495.5894679987978,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 499.8324709995359,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 381.22514499991667,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 461.54100700005074,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 472.06317499876604,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 516.256514001725,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 392.4098879979283,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 410.36886099755066,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 515.7459869988088,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 395.3846039985365,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 501.8306499987375,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 367.23548699956154,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 485.0204169997596,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 487.7201290000812,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 486.5632880027988,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 456.62716000151704,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 412.67711199907353,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 423.69947899715044,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 456.14311499957694,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 444.3310000024212,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 313.9055779975024,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 488.83985099746496,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 482.5054880020616,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 364.95872999876156,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 450.2966079999169,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 427.0299210002122,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 420.2819999991334,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 382.7524650005216,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 375.17086200023186,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 329.8659390020475,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 436.69116699675214,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 439.8122410020733,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 436.20444600310293,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 447.8636870007904,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 450.5082729992864,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 439.7484590008389,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 392.4233149991778,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 419.88964899792336,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 421.9440160013619,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 318.7157649990695,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 303.9342999982182,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 315.6507200001215,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 426.3819519983372,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 335.1288949997979,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 408.4092649973172,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 429.78133999713464,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 459.4381000024441,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 335.9644539996225,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 332.4480900009803,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 444.0176710013475,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 449.5837100002973,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 452.2395849999157,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 432.56278400076553,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 430.1116450005793,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 324.7662709982251,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 328.93661100024474,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 426.243281999632,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 343.9049599983264,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 328.7977399995725,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 440.6312020000769,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 418.14798500126926,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 415.84069000236923,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 411.3018469979579,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 307.75976800214266,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 320.79241200335673,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 301.8815800023731,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 300.92668399811373,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 271.9325239995669,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 100,
+        "successful": 81,
+        "failed": 19,
+        "wall_seconds": 0.45686878099877504,
+        "logical_bytes": 84934656,
+        "logical_mib_per_second": 177.29379499935055,
+        "latency_ms": {
+          "p50": 19.65937400018447,
+          "p95": 23.497119000239763,
+          "p99": 39.1741559978982
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 21.858395000890596,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 1,
+            "latency_ms": 21.866324001166504,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 2,
+            "latency_ms": 21.83149599659373,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 3,
+            "latency_ms": 39.1741559978982,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 6.603986999834888,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 5,
+            "latency_ms": 5.412934002379188,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 6,
+            "latency_ms": 5.257370001345407,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 7,
+            "latency_ms": 6.733761001669336,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 8,
+            "latency_ms": 5.744948000938166,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 9,
+            "latency_ms": 5.146396000782261,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 10,
+            "latency_ms": 9.669762999692466,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 11,
+            "latency_ms": 7.74835500124027,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 12,
+            "latency_ms": 5.5962269980227575,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 13,
+            "latency_ms": 5.065544999524718,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 14,
+            "latency_ms": 5.049832001532195,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 15,
+            "latency_ms": 4.694079001637874,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 16,
+            "latency_ms": 21.472516997164348,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 6.665085998974973,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 18,
+            "latency_ms": 4.978779998054961,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 19,
+            "latency_ms": 5.388494002545485,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 20,
+            "latency_ms": 6.56946800154401,
+            "ok": false,
+            "error": "exit=1; content_match=False; hdfs: HDFS: cannot read a file under construction\n"
+          },
+          {
+            "index": 21,
+            "latency_ms": 22.16226599921356,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 21.69162100108224,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 20.69132399992668,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 19.724909001524793,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 22.478988001239486,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 22.831157999462448,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 24.15935899989563,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 21.17712299877894,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 19.878375002008397,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 17.96333499805769,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 20.065742999577196,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 19.631783001386793,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 19.281168999441434,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 18.439294999552658,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 17.26231800057576,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 21.303076999174664,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 19.083152001257986,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 18.828707998181926,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 18.827528998372145,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 17.614094002055936,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 18.16711300125462,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 18.312377997062868,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 18.765883000014583,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 19.378665998374345,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 19.246940999437356,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 18.33839800019632,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 18.96958699944662,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 19.906834997527767,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 19.74697399782599,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 19.44382500005304,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 22.297501000139164,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 18.9357060007751,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 20.22326899896143,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 20.199743001285242,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 19.591862997913267,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 19.288093000795925,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 20.513251001830213,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 19.74112000243622,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 21.424739999929443,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 23.79352500065579,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 22.31201299946406,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 22.41211100044893,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 18.551733002823312,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 18.830993001756724,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 18.25940900016576,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 18.850374999601627,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 17.599798000446754,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 18.142486998840468,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 20.54125699942233,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 17.462339001212968,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 21.3438179998775,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 20.573461999447318,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 18.25626899881172,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 19.108342999970773,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 19.814794999547303,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 20.382017999509117,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 19.799319001322147,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 23.84339900163468,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 19.65937400018447,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 22.686231997795403,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 23.497119000239763,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 19.92499599873554,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 20.363470997835975,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 20.6187139992835,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 18.810294001013972,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 19.03985500030103,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 18.558930001745466,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 18.701605997193838,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 19.657159002235858,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 19.037690999539336,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 18.494210999051575,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 19.33218200065312,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 21.89788900068379,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 21.932649000518722,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 20.131135002884548,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 20.849134998570662,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 17.8603189997375,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 17.073614999389974,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 18.61463200111757,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 9.642984016998525,
+    "full_content_verified": false,
+    "remote_retained": true,
+    "exit_code": 1,
+    "owned_processes_stopped": true
+  },
+  "first_failure": "official same Rust CLI workload failed; inspect raw sample errors",
+  "reference_artifacts": {
+    "directory": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-82l1isc7",
+    "bytes": 25165598,
+    "files": [
+      {
+        "path": "name/current/VERSION",
+        "bytes": 212,
+        "sha256": "395f983e3c24c5a4cdc501ccab54c38727998431d5c71b452dd0b398820b9c80"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000",
+        "bytes": 399,
+        "sha256": "1851f6264cc53674c9c7c64c3db94b691cccd96693ab468f4f8538f381f427db"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000.md5",
+        "bytes": 62,
+        "sha256": "8b11c55737a41608fb7c14556733394ee6fa1596df4770a38d392578741ef022"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000001234",
+        "bytes": 13884,
+        "sha256": "f8310b89fdbf1bf522f8150ba04617befc3d6f3d341c6e394d109bc80db2d840"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000001234.md5",
+        "bytes": 62,
+        "sha256": "494e0da8855b4566c6ad8fda91677033e3855f6dde403c0a9cf386350f051587"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/VERSION",
+        "bytes": 139,
+        "sha256": "a31bc51df30ba255235bb606b876a955b45d81c14d3554477fc47c769394d27d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741825",
+        "bytes": 4096,
+        "sha256": "5ab775379b00e0ca28b6ee8c0b71b2e54307875de77c156356740d946a181be6"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741825_1001.meta",
+        "bytes": 39,
+        "sha256": "d258d113947559b9807c2a71d5979bd7fb075f4ec268d76a0e86314ae4194e71"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741826",
+        "bytes": 4096,
+        "sha256": "98fe0650dd5ac5b8be7bb2cd838891886147eef48d679bc986ea1d7a0e3ea33b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741826_1002.meta",
+        "bytes": 39,
+        "sha256": "2234b6c433c59804eb258944961d493140b546142fb8018f5d66acaedfc20e61"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741827",
+        "bytes": 3845,
+        "sha256": "4eebebf4bae5d3dcf3442cd71d5ead4b3a1e5a6826376859c995240193a5ea65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741827_1003.meta",
+        "bytes": 39,
+        "sha256": "91382b47b7b94077f27630ba4e8eff35edc87f132e36f140cd60d83f09d59c7e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741828",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741828_1004.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741829",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741829_1005.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741830",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741830_1006.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741831",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741831_1007.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741832",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741832_1008.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741833",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741833_1009.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741834",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741834_1010.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741835",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741835_1011.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741836",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741836_1012.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741837",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741837_1013.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741838",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741838_1014.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741839",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741839_1015.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741840",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741840_1016.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741841",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741841_1017.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741842",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741842_1018.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741843",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741843_1019.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741844",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741844_1020.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741845",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741845_1021.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741846",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741846_1022.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741847",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741847_1023.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741848",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741848_1024.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741849",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741849_1025.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741850",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741850_1026.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741851",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741851_1027.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741852",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741852_1028.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741853",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741853_1029.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741854",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741854_1030.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741855",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741855_1031.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741856",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741856_1032.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741857",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741857_1033.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741858",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741858_1034.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741859",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741859_1035.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741860",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741860_1036.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741861",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741861_1037.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741862",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741862_1038.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741863",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741863_1039.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741864",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741864_1040.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741865",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741865_1041.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741866",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741866_1042.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741867",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741867_1043.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741868",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741868_1044.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741869",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741869_1045.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741870",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741870_1046.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741871",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741871_1047.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741872",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741872_1048.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741873",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741873_1049.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741874",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741874_1050.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741875",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741875_1051.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741876",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741876_1052.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741877",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741877_1053.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741878",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741878_1054.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741879",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741879_1055.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741880",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741880_1056.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741881",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741881_1057.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741882",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741882_1058.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741883",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741883_1059.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741884",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741884_1060.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741885",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741885_1061.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741886",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741886_1062.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741887",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741887_1063.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741888",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741888_1064.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741889",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741889_1065.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741890",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741890_1066.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741891",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741891_1067.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741892",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741892_1068.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741893",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741893_1069.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741894",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741894_1070.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741895",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741895_1071.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741896",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741896_1072.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741897",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741897_1073.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741898",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741898_1074.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741899",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741899_1075.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741900",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741900_1076.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741901",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741901_1077.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741902",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741902_1078.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741903",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741903_1079.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741904",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741904_1080.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741905",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741905_1081.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741906",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741906_1082.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741907",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741907_1083.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741908",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741908_1084.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741909",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741909_1085.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741910",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741910_1086.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741911",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741911_1087.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741912",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741912_1088.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741913",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741913_1089.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741914",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741914_1090.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741915",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741915_1091.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741916",
+        "bytes": 262144,
+        "sha256": "fb8e5516deb718da1ef8828a0e8be77a7bcbd8b1be2badc9be355f95173df916"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741916_1092.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741917",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741917_1093.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741918",
+        "bytes": 262144,
+        "sha256": "aef4b1e32bd3e56291ef616788bf04c3ebaa7e984bce141ea7b9a9a109a74d3b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741918_1094.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741919",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741919_1095.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741920",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741920_1096.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741921",
+        "bytes": 262144,
+        "sha256": "1b07bf85c2f83e47df59d9ba8fa44fa6d3267f488d225dd1500e483255c0947d"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741921_1097.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741922",
+        "bytes": 262144,
+        "sha256": "537489c405da317d61bb7301912517adf77d068279244fb928626ae0e3f89c65"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741922_1098.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741923_1099.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741924_1100.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741925_1101.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741926_1102.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741927_1103.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741928_1104.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741929_1105.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741930_1106.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741931_1107.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741932_1108.meta",
+        "bytes": 2055,
+        "sha256": "0333a1bf0879aaeebba0ecf1b8ce02cf59ad1d0ef19c549f0f70bdca62108ecf"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741933_1109.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741934_1110.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741935_1111.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741936_1112.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741937_1113.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741938_1114.meta",
+        "bytes": 2055,
+        "sha256": "fdf0d8dfff8c1435ee1469de2090d4499f428ab451f30fc999d0777292d9856e"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741939_1115.meta",
+        "bytes": 2055,
+        "sha256": "38323ff330e491b201ed20766d4330dfb3087d9b9aef3abbad17377ba76b6cb1"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741940_1116.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/BP-791917263-127.0.1.1-1797496749682/current/finalized/subdir0/subdir0/blk_1073741941_1117.meta",
+        "bytes": 2055,
+        "sha256": "6d83fefdf3ffef3ada7bf335b8c684864ec4946098689392795772bdce918a8b"
+      },
+      {
+        "path": "dn-0/current/VERSION",
+        "bytes": 229,
+        "sha256": "07504c5a746fce59aed2baca5c4543d4868a1cd1078649cce407baef4375ca2c"
+      },
+      {
+        "path": "dn-1/current/BP-791917263-127.0.1.1-1797496749682/current/VERSION",
+        "bytes": 139,
+        "sha256": "a31bc51df30ba255235bb606b876a955b45d81c14d3554477fc47c769394d27d"
+      },
+      {
+        "path": "dn-1/current/VERSION",
+        "bytes": 229,
+        "sha256": "b5fd610fca986232e8857482fcc63cab27516d5635689d50e8eb96089cc9d751"
+      },
+      {
+        "path": "dn-2/current/BP-791917263-127.0.1.1-1797496749682/current/VERSION",
+        "bytes": 139,
+        "sha256": "79fb3e1ee5be6014a56fae94b2cb22b034c99d926f33acbff1133ddd1fb67041"
+      }
+    ],
+    "migration_fixture": {
+      "hdfs_path": "/migration-fixture/known-12037.bin",
+      "local_path": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-82l1isc7/known-12037.bin",
+      "bytes": 12037,
+      "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22"
+    }
+  },
+  "migration_fixture": {
+    "hdfs_path": "/migration-fixture/known-12037.bin",
+    "local_path": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-82l1isc7/known-12037.bin",
+    "bytes": 12037,
+    "sha256": "e8987e845aad4c48c75a742be0993e7c5d0b6ea874f9a88a4a7e488c21047e22"
+  },
+  "server_log_tail": "current/fsimage.ckpt_0000000000000001234 using no compression\n[FSImageSaver for /tmp/hadoop-reference-runs/server-compare-82l1isc7/server/name of type IMAGE_AND_EDITS] INFO org.apache.hadoop.hdfs.server.namenode.FSImageFormatProtobuf - Image file /tmp/hadoop-reference-runs/server-compare-82l1isc7/server/name/current/fsimage.ckpt_0000000000000001234 of size 13884 bytes saved in 0 seconds .\n[FSImageSaver for /tmp/hadoop-reference-runs/server-compare-82l1isc7/server/name of type IMAGE_AND_EDITS] INFO org.apache.hadoop.hdfs.server.common.Storage - setMostRecentCheckpointInfo txid is 1234, time is 1797496804027\n[IPC Server handler 5 on default port 46153] INFO org.apache.hadoop.hdfs.server.namenode.NNStorageRetentionManager - Going to retain 2 images with txid >= 0\n[IPC Server handler 5 on default port 46153] INFO org.apache.hadoop.hdfs.server.namenode.FSEditLog - Starting log segment at 1235\n[IPC Server handler 5 on default port 46153] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem - New namespace image has been created\n[IPC Server handler 5 on default port 46153] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem.audit - allowed=true\tugi=root (auth:SIMPLE)\tip=/127.0.0.1\tcmd=saveNamespace\tsrc=null\tdst=null\tperm=null\tproto=rpc\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DirectoryScanner - Shutdown has been called\n[org.apache.hadoop.hdfs.server.datanode.DataXceiverServer@1de13f34] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Closing all peers.\n[VolumeScannerThread(/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-0)] INFO org.apache.hadoop.hdfs.server.datanode.VolumeScanner - VolumeScanner(/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-0, DS-f45c5b39-c0cf-49fb-a27f-48ec3b2a4e1f) exiting.\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.w.WebAppContext@33e3bd2e{datanode,/,null,STOPPED}{jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/datanode}\n[main] INFO org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@4863c8ac{HTTP/1.1, (http/1.1)}{127.0.0.1:0}\n[main] INFO org.eclipse.jetty.server.session - node0 Stopped scavenging\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.s.ServletContextHandler@3de79067{static,/static,jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/static,STOPPED}\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Waiting up to 30 seconds for transfer threads to complete\n[main] INFO org.apache.hadoop.ipc.Server - Stopping server on 35961\n[IPC Server listener on 0] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server listener on 0\n[IPC Server Responder] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server Responder\n[Command processor] ERROR org.apache.hadoop.hdfs.server.datanode.DataNode - Command processor encountered interrupt and exit.\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] WARN org.apache.hadoop.hdfs.server.datanode.IncrementalBlockReportManager - IncrementalBlockReportManager interrupted\n[Command processor] WARN org.apache.hadoop.hdfs.server.datanode.DataNode - Ending command processor service for: Thread[Command processor,5,main]\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] WARN org.apache.hadoop.hdfs.server.datanode.DataNode - Ending block pool service for: Block pool BP-791917263-127.0.1.1-1797496749682 (Datanode Uuid 89a62e81-c0b6-4449-ba41-d53844769f0e) service to localhost/127.0.0.1:46153\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Removed Block pool BP-791917263-127.0.1.1-1797496749682 (Datanode Uuid 89a62e81-c0b6-4449-ba41-d53844769f0e)\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetImpl - Removing block pool BP-791917263-127.0.1.1-1797496749682\n[refreshUsed-/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-0/current/BP-791917263-127.0.1.1-1797496749682] WARN org.apache.hadoop.fs.CachingGetSpaceUsed - Thread Interrupted waiting to refresh disk information: sleep interrupted\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetAsyncDiskService - Shutting down all async disk service threads\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetAsyncDiskService - All async disk service threads have been shut down\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.RamDiskAsyncLazyPersistService - Shutting down all async lazy persist service threads\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.RamDiskAsyncLazyPersistService - All async lazy persist service threads have been shut down\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Shutdown complete.\n[main] WARN org.apache.hadoop.hdfs.server.datanode.DataSetLockManager - not open lock leak check func\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DirectoryScanner - Shutdown has been called\n[org.apache.hadoop.hdfs.server.datanode.DataXceiverServer@1152900] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Closing all peers.\n[VolumeScannerThread(/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-1)] INFO org.apache.hadoop.hdfs.server.datanode.VolumeScanner - VolumeScanner(/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-1, DS-5f6dc009-98c8-4fbb-972a-f06d6561a492) exiting.\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.w.WebAppContext@2c8ff67{datanode,/,null,STOPPED}{jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/datanode}\n[main] INFO org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@7e747037{HTTP/1.1, (http/1.1)}{127.0.0.1:0}\n[main] INFO org.eclipse.jetty.server.session - node0 Stopped scavenging\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.s.ServletContextHandler@2296127{static,/static,jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/static,STOPPED}\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Waiting up to 30 seconds for transfer threads to complete\n[main] INFO org.apache.hadoop.ipc.Server - Stopping server on 38683\n[IPC Server listener on 0] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server listener on 0\n[IPC Server Responder] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server Responder\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] WARN org.apache.hadoop.hdfs.server.datanode.IncrementalBlockReportManager - IncrementalBlockReportManager interrupted\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] WARN org.apache.hadoop.hdfs.server.datanode.DataNode - Ending block pool service for: Block pool BP-791917263-127.0.1.1-1797496749682 (Datanode Uuid 0051f8ec-32d8-499c-ad90-a0f1c0ac090b) service to localhost/127.0.0.1:46153\n[Command processor] ERROR org.apache.hadoop.hdfs.server.datanode.DataNode - Command processor encountered interrupt and exit.\n[Command processor] WARN org.apache.hadoop.hdfs.server.datanode.DataNode - Ending command processor service for: Thread[Command processor,5,main]\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Removed Block pool BP-791917263-127.0.1.1-1797496749682 (Datanode Uuid 0051f8ec-32d8-499c-ad90-a0f1c0ac090b)\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetImpl - Removing block pool BP-791917263-127.0.1.1-1797496749682\n[refreshUsed-/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-1/current/BP-791917263-127.0.1.1-1797496749682] WARN org.apache.hadoop.fs.CachingGetSpaceUsed - Thread Interrupted waiting to refresh disk information: sleep interrupted\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetAsyncDiskService - Shutting down all async disk service threads\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetAsyncDiskService - All async disk service threads have been shut down\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.RamDiskAsyncLazyPersistService - Shutting down all async lazy persist service threads\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.RamDiskAsyncLazyPersistService - All async lazy persist service threads have been shut down\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Shutdown complete.\n[main] WARN org.apache.hadoop.hdfs.server.datanode.DataSetLockManager - not open lock leak check func\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DirectoryScanner - Shutdown has been called\n[org.apache.hadoop.hdfs.server.datanode.DataXceiverServer@334540a0] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Closing all peers.\n[VolumeScannerThread(/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-2)] INFO org.apache.hadoop.hdfs.server.datanode.VolumeScanner - VolumeScanner(/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-2, DS-d0568a6b-6ead-404d-b3d3-338ffbd4fc81) exiting.\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.w.WebAppContext@4d4df0f4{datanode,/,null,STOPPED}{jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/datanode}\n[main] INFO org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@72eed547{HTTP/1.1, (http/1.1)}{127.0.0.1:0}\n[main] INFO org.eclipse.jetty.server.session - node0 Stopped scavenging\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.s.ServletContextHandler@7ef8e623{static,/static,jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/static,STOPPED}\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Waiting up to 30 seconds for transfer threads to complete\n[main] INFO org.apache.hadoop.ipc.Server - Stopping server on 40993\n[IPC Server listener on 0] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server listener on 0\n[IPC Server Responder] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server Responder\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] WARN org.apache.hadoop.hdfs.server.datanode.IncrementalBlockReportManager - IncrementalBlockReportManager interrupted\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] WARN org.apache.hadoop.hdfs.server.datanode.DataNode - Ending block pool service for: Block pool BP-791917263-127.0.1.1-1797496749682 (Datanode Uuid e4d643e2-5b71-44bd-928b-f93c26d0f0c7) service to localhost/127.0.0.1:46153\n[Command processor] ERROR org.apache.hadoop.hdfs.server.datanode.DataNode - Command processor encountered interrupt and exit.\n[Command processor] WARN org.apache.hadoop.hdfs.server.datanode.DataNode - Ending command processor service for: Thread[Command processor,5,main]\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Removed Block pool BP-791917263-127.0.1.1-1797496749682 (Datanode Uuid e4d643e2-5b71-44bd-928b-f93c26d0f0c7)\n[BP-791917263-127.0.1.1-1797496749682 heartbeating to localhost/127.0.0.1:46153] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetImpl - Removing block pool BP-791917263-127.0.1.1-1797496749682\n[refreshUsed-/tmp/hadoop-reference-runs/server-compare-82l1isc7/server/dn-2/current/BP-791917263-127.0.1.1-1797496749682] WARN org.apache.hadoop.fs.CachingGetSpaceUsed - Thread Interrupted waiting to refresh disk information: sleep interrupted\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetAsyncDiskService - Shutting down all async disk service threads\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.FsDatasetAsyncDiskService - All async disk service threads have been shut down\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.RamDiskAsyncLazyPersistService - Shutting down all async lazy persist service threads\n[main] INFO org.apache.hadoop.hdfs.server.datanode.fsdataset.impl.RamDiskAsyncLazyPersistService - All async lazy persist service threads have been shut down\n[main] INFO org.apache.hadoop.hdfs.server.datanode.DataNode - Shutdown complete.\n[main] WARN org.apache.hadoop.hdfs.server.datanode.DataSetLockManager - not open lock leak check func\n[main] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem - Stopping services started for active state\n[main] INFO org.apache.hadoop.hdfs.server.namenode.FSEditLog - Ending log segment 1235, 1235\n[org.apache.hadoop.hdfs.server.namenode.FSNamesystem$LazyPersistFileScrubber@691567ea] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem - LazyPersistFileScrubber was interrupted, exiting\n[org.apache.hadoop.hdfs.server.namenode.FSNamesystem$NameNodeEditLogRoller@14de1901] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem - NameNodeEditLogRoller was interrupted, exiting\n[main] INFO org.apache.hadoop.hdfs.server.namenode.FSEditLog - Number of transactions: 2 Total time for transactions(ms): 0 Number of transactions batched in Syncs: 0 Number of syncs: 3 SyncTimes(ms): 11 \n[main] INFO org.apache.hadoop.hdfs.server.namenode.FileJournalManager - Finalizing edits file /tmp/hadoop-reference-runs/server-compare-82l1isc7/server/name/current/edits_inprogress_0000000000000001235 -> /tmp/hadoop-reference-runs/server-compare-82l1isc7/server/name/current/edits_0000000000000001235-0000000000000001236\n[FSEditLogAsync] INFO org.apache.hadoop.hdfs.server.namenode.FSEditLog - FSEditLogAsync was interrupted, exiting\n[CacheReplicationMonitor(1192196539)] INFO org.apache.hadoop.hdfs.server.blockmanagement.CacheReplicationMonitor - Shutting down CacheReplicationMonitor\n[main] INFO org.apache.hadoop.ipc.Server - Stopping server on 46153\n[IPC Server listener on 0] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server listener on 0\n[IPC Server Responder] INFO org.apache.hadoop.ipc.Server - Stopping IPC Server Responder\n[RedundancyMonitor] INFO org.apache.hadoop.hdfs.server.blockmanagement.BlockManager - Stopping RedundancyMonitor.\n[MarkedDeleteBlockScrubberThread] INFO org.apache.hadoop.hdfs.server.blockmanagement.BlockManager - Stopping MarkedDeleteBlockScrubber.\n[main] INFO org.apache.hadoop.hdfs.server.blockmanagement.DatanodeManager - Slow peers collection thread shutdown\n[main] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem - Stopping services started for active state\n[main] INFO org.apache.hadoop.hdfs.server.namenode.FSNamesystem - Stopping services started for standby state\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.w.WebAppContext@7d528cf7{hdfs,/,null,STOPPED}{jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/hdfs}\n[main] INFO org.eclipse.jetty.server.AbstractConnector - Stopped ServerConnector@4159e81b{HTTP/1.1, (http/1.1)}{127.0.0.1:0}\n[main] INFO org.eclipse.jetty.server.session - node0 Stopped scavenging\n[main] INFO org.eclipse.jetty.server.handler.ContextHandler - Stopped o.e.j.s.ServletContextHandler@265c5d69{static,/static,jar:file:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar!/webapps/static,STOPPED}\n[shutdown-hook-0] INFO org.apache.hadoop.hdfs.server.namenode.FSImage - FSImageSaver clean checkpoint: txid=1234 when meet shutdown.\n[shutdown-hook-0] INFO org.apache.hadoop.hdfs.server.namenode.FSImage - FSImageSaver clean checkpoint: txid=0 when meet shutdown.\n",
+  "exit_code": 1,
+  "owned_processes_stopped": true
+}

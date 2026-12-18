@@ -1,0 +1,2849 @@
+{
+  "timestamp_utc": "2026-12-17T08:16:39.875250+00:00",
+  "work": "/tmp/hadoop-reference-runs/server-compare-gi4pabou",
+  "java_home": "/tmp/hadoop-reference-jre",
+  "artifact_lock_sha256": "6a0fde99ec1aa26a6e507c71908b970f6c1874c762577787ae7626726c1a779e",
+  "server_source_sha256": "df4c4816ebea71ce52aa2849c4b93003a3586a71b48158a2fd6398177bbd3465",
+  "compiler_exit_code": 0,
+  "scope": "official Hadoop3.5.0 server loopback-only; same Rust CLI both endpoints; SIMPLE isolated test only",
+  "server_command": [
+    "/tmp/hadoop-reference-jre/bin/java",
+    "-Xms128m",
+    "-Xmx1g",
+    "-Djava.net.preferIPv4Stack=true",
+    "-cp",
+    "/tmp/hadoop-reference-runs/server-compare-gi4pabou/classes:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/aopalliance-repackaged-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/audience-annotations-0.12.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/avro-1.11.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/bcprov-jdk18on-1.82.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-cli-1.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-codec-1.15.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-collections4-4.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-compress-1.26.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-configuration2-2.10.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-daemon-1.0.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-io-2.16.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-lang3-3.18.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-logging-1.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-math3-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-net-3.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/commons-text-1.14.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-client-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-framework-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/curator-recipes-5.2.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/dnsjava-3.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/failureaccess-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/gson-2.9.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/guava-33.4.8-jre.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-annotations-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-auth-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-common-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0-tests.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-hdfs-client-3.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-guava-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hadoop-shaded-protobuf_3_25-1.5.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-api-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-locator-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/hk2-utils-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpclient-4.5.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/httpcore-4.4.13.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/istack-commons-runtime-3.0.12.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/j2objc-annotations-3.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-annotations-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-core-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jackson-databind-2.18.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-1.2.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.activation-api-1.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.annotation-api-1.3.5.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.inject-2.6.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet-api-4.0.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.servlet.jsp-api-2.3.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.validation-api-2.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.ws.rs-api-2.1.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jakarta.xml.bind-api-2.3.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javassist-3.30.2-GA.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/javax.servlet-api-3.1.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jaxb-runtime-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-client-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-common-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-container-servlet-core-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-hk2-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jersey-server-2.46.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-http-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-io-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-security-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-server-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-servlet-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-util-ajax-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-webapp-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jetty-xml-9.4.58.v20250814.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsch-0.1.55.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jspecify-1.0.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/jsr305-3.0.2.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-core-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-crypto-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerb-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-asn1-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-config-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-pkix-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/kerby-util-2.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/leveldbjni-all-1.8.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/metrics-core-3.2.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-all-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-buffer-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-haproxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-http2-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-memcache-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-mqtt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-redis-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-smtp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-socks-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-stomp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-codec-xml-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-proxy-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-handler-ssl-ocsp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-classes-macos-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-resolver-dns-native-macos-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-classes-kqueue-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-riscv64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final-linux-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-epoll-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-aarch_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-kqueue-4.1.130.Final-osx-x86_64.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-native-unix-common-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-rxtx-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-sctp-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/netty-transport-udt-4.1.130.Final.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/nimbus-jose-jwt-10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/osgi-resource-locator-1.0.3.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/re2j-1.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/reload4j-1.2.22.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-api-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/slf4j-simple-1.7.36.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/snappy-java-1.1.10.4.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/stax2-api-4.2.1.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/txw2-2.3.9.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/woodstox-core-5.4.0.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-3.8.6.jar:/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/server-jars/zookeeper-jute-3.8.6.jar",
+    "ReferenceServer",
+    "/tmp/hadoop-reference-runs/server-compare-gi4pabou/server"
+  ],
+  "server": {
+    "namenode": "127.0.0.1:44221",
+    "datanodes": 3,
+    "hadoop": "3.5.0",
+    "loopback_only": true
+  },
+  "native_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "100",
+    "--bytes",
+    "1048576",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "4",
+    "--replication",
+    "3",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-gi4pabou/native-load.json"
+  ],
+  "native_load_exit_code": 0,
+  "native_load": {
+    "timestamp_utc": "2026-12-17T08:17:04.235868+00:00",
+    "mode": "owned-loopback",
+    "samples_per_phase": 100,
+    "concurrency": 4,
+    "bytes_per_file": 1048576,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "65f635298c0d51ec41f0bb5ea42d38065b9f3619769a9ffd4a46a1bc20b6f876",
+    "remote_prefix": "/native-load-34887ee4da5c4f51bc2a0456677e614a",
+    "work_dir": "/tmp/native-load-fc05bvb6",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "3d4dde81a2c35cdbc9b240b8c97949fdc39ed8402da64ea6f2d6c2ba38682066",
+    "binary_sha256": {
+      "namenode": "b33c31e10295642410446474bb744f09326a96e243406932cffef31cf49c8ec9",
+      "datanode": "81a06401bf04060a7fde7b71da720e71900e5cecb1543d4840ae9a1d348a2e8d",
+      "hdfs": "158bd4d81bf2cd24cc684667b82af70f46b39fc513b1f3bb0334fafd8452da87"
+    },
+    "namenode": "127.0.0.1:39881",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:39881",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/namenode",
+        "--bind",
+        "127.0.0.1:39881",
+        "--data-dir",
+        "/tmp/native-load-fc05bvb6/nn",
+        "--allow-insecure-simple",
+        "--datanode",
+        "127.0.0.1:47137",
+        "--datanode",
+        "127.0.0.1:48731",
+        "--datanode",
+        "127.0.0.1:55195"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:47137",
+        "--data-dir",
+        "/tmp/native-load-fc05bvb6/dn-47137",
+        "--namenode",
+        "127.0.0.1:39881",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:48731",
+        "--peer",
+        "127.0.0.1:55195"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:48731",
+        "--data-dir",
+        "/tmp/native-load-fc05bvb6/dn-48731",
+        "--namenode",
+        "127.0.0.1:39881",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:47137",
+        "--peer",
+        "127.0.0.1:55195"
+      ],
+      [
+        "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/datanode",
+        "--bind",
+        "127.0.0.1:55195",
+        "--data-dir",
+        "/tmp/native-load-fc05bvb6/dn-55195",
+        "--namenode",
+        "127.0.0.1:39881",
+        "--heartbeat-seconds",
+        "1",
+        "--allow-insecure-simple",
+        "--peer",
+        "127.0.0.1:47137",
+        "--peer",
+        "127.0.0.1:48731"
+      ]
+    ],
+    "owned_pids": [
+      436,
+      437,
+      442,
+      446
+    ],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-34887ee4da5c4f51bc2a0456677e614a/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 1048576,
+        "read_sha256": "65f635298c0d51ec41f0bb5ea42d38065b9f3619769a9ffd4a46a1bc20b6f876",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 123.97953298100038,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 0.8065847450427548,
+        "latency_ms": {
+          "p50": 1497.2374539975135,
+          "p95": 17925.421872001607,
+          "p99": 18951.582763998886
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 1306.8882200022927,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 1369.4168020010693,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 1313.1694590010738,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 1278.4806060008123,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 1416.3352150026185,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 1395.3622549997817,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 1422.5755920015217,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 1410.0235190016974,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 1420.8562200001325,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 1437.047485000221,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 1449.3318749991886,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 1451.5581499981636,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 1422.0413149996602,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 1451.205599001696,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 1433.7192799976037,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 1449.0275999996811,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 1323.6540269972465,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 1292.511583000305,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 1257.6823399977002,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 1348.1983609999588,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 1372.3117089975858,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 1396.7455250021885,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 1404.885801999626,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 1397.1266009975807,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 1443.4137630014447,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 1435.2296750003006,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 1416.23089100176,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 1439.5950360012648,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 1501.8093660000886,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 1470.4296929994598,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 1497.0053550023295,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 1536.6916049970314,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 1431.7536269991251,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 1444.9723569996422,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 1475.9015519994136,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 1433.898355000565,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 1354.0164250007365,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 1328.5091599973384,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 1394.3596209974203,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 1359.3884690017148,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 1446.4197300003434,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 1501.019035000354,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 1528.111338000599,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 1456.2085549987387,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 1669.6483390005596,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 1720.0437969986524,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 1724.7770440008026,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 1728.8328159993398,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 1619.8727369992412,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 1630.533605999517,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 1533.7291699979687,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 1610.9695919985825,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 1372.3035139992135,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 1475.0312559990562,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 1409.3091770009778,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 1457.2193799976958,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 1493.7689069993212,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 1547.1000590005133,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 1548.51263999808,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 1497.2374539975135,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 1548.8535019976553,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 1421.7904540018935,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 1401.3694409986783,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 1445.1450989981822,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 1485.9593659966777,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 1535.9354699976393,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 1499.3582470015099,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 1531.5917499974603,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 1588.3520369970938,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 1778.919249001774,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 2002.2497009995277,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 2309.7327909999876,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 13113.3843839998,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 13779.84861799996,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 14573.848154999723,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 15325.445338999998,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 18792.086943998584,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 18951.582763998886,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 19022.54766799888,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 18345.418671000516,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 16797.766575000423,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 16281.85110800041,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 16232.48831300225,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 16744.775052997284,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 17406.02024799955,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 18169.10027799895,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 17925.421872001607,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 17693.93145199865,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 15533.57999900254,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 14710.820457999944,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 14675.08232199907,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 14945.234511000308,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 9593.436809002014,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 9402.812907002954,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 9186.3153100021,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 8858.845318998647,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 5742.359629002749,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 5637.894625000627,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 5297.175479001453,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 4822.135616999731,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 1.2139108650007984,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 82.3783713311885,
+        "latency_ms": {
+          "p50": 41.705529001774266,
+          "p95": 79.6834430002491,
+          "p99": 107.83720399922458
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 55.9646440015058,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 54.46424500041758,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 56.949420999444555,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 58.126046002143994,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 27.23618600066402,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 42.95717000059085,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 38.26237400062382,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 51.062081001873594,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 38.051602998166345,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 28.24285300084739,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 31.758721001097,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 39.767018002748955,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 29.02725400053896,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 28.020007001032354,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 24.523157000658102,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 38.64881800109288,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 72.84524699934991,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 72.5027520020376,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 53.23568700259784,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 39.79435499786632,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 41.705529001774266,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 23.730701999738812,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 65.9452890031389,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 62.059959996986436,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 63.31849699927261,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 99.03962599855731,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 35.06537000066601,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 55.63306199837825,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 69.59071299934294,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 68.6960499988345,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 107.83720399922458,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 67.37918799990439,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 39.63032100000419,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 78.38989299852983,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 63.27341599899228,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 61.78065899803187,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 38.49611799887498,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 25.060654999833787,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 31.275281999114668,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 28.544345001137117,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 80.92266699895845,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 32.305266002367716,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 60.693055998854106,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 60.5227379965072,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 69.468883000809,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 28.102455999032827,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 37.40462399946409,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 57.12460300128441,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 37.49920399786788,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 23.24136700190138,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 25.918823997926665,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 79.6834430002491,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 32.49221700025373,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 73.23695800005225,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 46.822536998661235,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 73.08565999846905,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 72.61601099889958,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 33.631260001129704,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 46.93441900235484,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 48.66409600072075,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 52.63719699723879,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 30.444944997725543,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 24.82021600008011,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 28.277081000851467,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 52.463276999333175,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 26.657769998564618,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 51.658775002579205,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 48.527421000471804,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 28.456867003114894,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 26.94811000037589,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 38.971843001490925,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 47.21160700137261,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 46.59389099833788,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 28.817157999583287,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 30.373631001566537,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 35.49535899946932,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 99.2079969983024,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 71.69902699752129,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 55.89434599824017,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 45.330349003052106,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 37.29130400097347,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 39.66563599897199,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 36.62496999822906,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 65.01847099934821,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 55.60441299894592,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 52.42872099915985,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 28.945728998223785,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 78.7071630002174,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 47.11542099903454,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 112.04431100122747,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 56.269583001267165,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 35.14847900078166,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 31.56426599889528,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 40.08074199737166,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 36.64585700244061,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 24.755831000220496,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 28.979007998714224,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 27.074544999777572,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 32.43736399963382,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 35.1549619990692,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 125.19362769000145,
+    "full_content_verified": true,
+    "remote_cleanup_ok": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "official_load_command": [
+    "/usr/bin/python3",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/tools/native-load.py",
+    "--bin-dir",
+    "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release",
+    "--samples",
+    "100",
+    "--bytes",
+    "1048576",
+    "--block-size",
+    "262144",
+    "--concurrency",
+    "4",
+    "--replication",
+    "3",
+    "--namenode",
+    "127.0.0.1:44221",
+    "--keep-remote",
+    "--output",
+    "/tmp/hadoop-reference-runs/server-compare-gi4pabou/official-load.json"
+  ],
+  "official_load_exit_code": 0,
+  "official_load": {
+    "timestamp_utc": "2026-12-17T08:19:11.441655+00:00",
+    "mode": "existing",
+    "samples_per_phase": 100,
+    "concurrency": 4,
+    "bytes_per_file": 1048576,
+    "block_size": 262144,
+    "replication": 3,
+    "payload_sha256": "faafbd1ddb73152dd17f1b76f8745ef752ca50d885115e1e970013640ac90661",
+    "remote_prefix": "/native-load-9e549854fbf34b6a91f90fbb6eca4721",
+    "work_dir": "/tmp/native-load-4mi_eqg9",
+    "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+    "script_sha256": "3d4dde81a2c35cdbc9b240b8c97949fdc39ed8402da64ea6f2d6c2ba38682066",
+    "namenode": "127.0.0.1:44221",
+    "client_prefix": [
+      "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/x86_64-unknown-linux-musl/release/hdfs",
+      "-fs",
+      "hdfs://127.0.0.1:44221",
+      "-user",
+      "hdfs",
+      "-replication",
+      "3",
+      "-block-size",
+      "262144",
+      "dfs"
+    ],
+    "commands": [],
+    "owned_pids": [],
+    "warmup_attempts": [
+      {
+        "index": 0,
+        "path": "/native-load-9e549854fbf34b6a91f90fbb6eca4721/warmup-0",
+        "write_exit_code": 0,
+        "write_stderr": "",
+        "read_exit_code": 0,
+        "read_stderr": "",
+        "read_bytes": 1048576,
+        "read_sha256": "faafbd1ddb73152dd17f1b76f8745ef752ca50d885115e1e970013640ac90661",
+        "content_match": true
+      }
+    ],
+    "phases": {
+      "write": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 37.474552480001876,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 2.6684774969191305,
+        "latency_ms": {
+          "p50": 1424.1227300008177,
+          "p95": 2286.4337190003425,
+          "p99": 2442.593315998238
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 1801.3347039996006,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 1699.5412520009268,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 1796.2972429995716,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 1698.4563689984498,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 1226.5738759997475,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 1327.2184609995747,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 1321.0382090001076,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 1198.9186379978491,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 1026.921313998173,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 1080.0372670018987,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 1124.2393360007554,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 1188.0408069991972,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 1286.7491329998302,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 1468.0094360010116,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 1360.5768179986626,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 1473.7664759995823,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 1623.9675379983964,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 1882.4671410002338,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 1989.3658910004888,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 2018.3645139986766,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 2033.8349119992927,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 2005.931387997407,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 1821.0328860004665,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 1970.8431910003128,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 1933.3207050003693,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 1911.5111400024034,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 1902.7391560011893,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 1710.0706759993045,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 1873.7589030024537,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 2140.681876000599,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 2027.9864389995055,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 1984.609602997807,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 2251.610122002603,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 2220.5506390018854,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 2286.4337190003425,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 2293.753000001743,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 1560.7330189995992,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 1583.0156869997154,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 1684.0713239980687,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 1518.3751189979375,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 1418.3198680002533,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 1264.9551530012104,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 1156.8751929989958,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 1109.0313020031317,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 936.2566950003384,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 782.7022630008287,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 780.0178390025394,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 836.1836280018906,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 893.1828590029909,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 892.7906159988197,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 823.1328840010974,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 922.8779430013674,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 1367.0385820005322,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 1512.269044000277,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 1369.5189030004258,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 1495.3328449992114,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 1427.2131609977805,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 1340.216087999579,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 1464.1098430001875,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 1502.3017229977995,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 1162.8712759993505,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 1280.5472879990702,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 1292.9533650021767,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 1133.2072259974666,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 1312.9194130015094,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 1119.077183000627,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 1194.638646000385,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 1130.5567660019733,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 943.4226320008747,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 897.4436649987183,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 922.7896310003416,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 985.7578640003339,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 1282.108805997268,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 1252.7268919984635,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 1064.3555460010248,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 1077.9874670006393,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 1110.0508050003555,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 1122.4443959981727,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 1086.0248259996297,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 1001.8971680001414,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 1265.5975830020907,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 1424.1227300008177,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 1360.6572479984607,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 1427.5282000016887,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 1788.2310780005355,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 1971.5131660013867,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 1940.4595990017697,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 1863.8094699999783,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 2363.990414,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 2432.025991001865,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 2451.5884930005996,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 2442.593315998238,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 1707.9846899978293,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 1646.8735020025633,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 1635.9448449984484,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 1659.0867349987093,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 1384.4316810027522,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 1495.3022560002864,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 1507.6565660019696,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 1364.7268790009548,
+            "ok": true,
+            "error": null
+          }
+        ]
+      },
+      "read": {
+        "samples": 100,
+        "successful": 100,
+        "failed": 0,
+        "wall_seconds": 1.6000455739995232,
+        "logical_bytes": 104857600,
+        "logical_mib_per_second": 62.49821981634993,
+        "latency_ms": {
+          "p50": 60.91999600175768,
+          "p95": 110.51035300260992,
+          "p99": 114.23782199926791
+        },
+        "percentile_method": "nearest rank; successful samples only",
+        "raw_samples": [
+          {
+            "index": 0,
+            "latency_ms": 145.88387999901897,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 1,
+            "latency_ms": 114.23782199926791,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 2,
+            "latency_ms": 114.20379300034256,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 3,
+            "latency_ms": 112.27307999797631,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 4,
+            "latency_ms": 48.81032900084392,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 5,
+            "latency_ms": 63.459093998972094,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 6,
+            "latency_ms": 66.55028699969989,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 7,
+            "latency_ms": 71.27044799926807,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 8,
+            "latency_ms": 75.2150320004148,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 9,
+            "latency_ms": 54.94701099814847,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 10,
+            "latency_ms": 45.9128549991874,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 11,
+            "latency_ms": 68.16766600240953,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 12,
+            "latency_ms": 35.295888999826275,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 13,
+            "latency_ms": 48.812216002261266,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 14,
+            "latency_ms": 39.78567199737881,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 15,
+            "latency_ms": 55.551746001583524,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 16,
+            "latency_ms": 47.6932579986169,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 17,
+            "latency_ms": 83.99393899890129,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 18,
+            "latency_ms": 70.66745500196703,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 19,
+            "latency_ms": 94.65708000061568,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 20,
+            "latency_ms": 70.81435399959446,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 21,
+            "latency_ms": 60.91999600175768,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 22,
+            "latency_ms": 42.708125001809094,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 23,
+            "latency_ms": 69.51305099937599,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 24,
+            "latency_ms": 41.659036000055494,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 25,
+            "latency_ms": 51.979353000206174,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 26,
+            "latency_ms": 56.94435600162251,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 27,
+            "latency_ms": 48.21867699865834,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 28,
+            "latency_ms": 89.42414600096527,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 29,
+            "latency_ms": 71.66827800028841,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 30,
+            "latency_ms": 83.69664800193277,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 31,
+            "latency_ms": 56.78748200080008,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 32,
+            "latency_ms": 53.3852120024676,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 33,
+            "latency_ms": 85.14330600155517,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 34,
+            "latency_ms": 78.11885400224128,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 35,
+            "latency_ms": 68.60664800115046,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 36,
+            "latency_ms": 45.46882700014976,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 37,
+            "latency_ms": 47.9828860006819,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 38,
+            "latency_ms": 63.16726099976222,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 39,
+            "latency_ms": 37.89629400125705,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 40,
+            "latency_ms": 59.440668002935126,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 41,
+            "latency_ms": 88.9319970010547,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 42,
+            "latency_ms": 110.51035300260992,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 43,
+            "latency_ms": 64.02001300011761,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 44,
+            "latency_ms": 88.26332299940987,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 45,
+            "latency_ms": 62.89897699753055,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 46,
+            "latency_ms": 81.23082500242162,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 47,
+            "latency_ms": 82.5595729984343,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 48,
+            "latency_ms": 81.94662399910158,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 49,
+            "latency_ms": 70.78476100286935,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 50,
+            "latency_ms": 60.10775799950352,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 51,
+            "latency_ms": 85.90827499938314,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 52,
+            "latency_ms": 49.96794799808413,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 53,
+            "latency_ms": 50.459246998798335,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 54,
+            "latency_ms": 52.221439000277314,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 55,
+            "latency_ms": 32.134925000718795,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 56,
+            "latency_ms": 57.256626001617406,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 57,
+            "latency_ms": 111.74883900093846,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 58,
+            "latency_ms": 47.30868300248403,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 59,
+            "latency_ms": 34.58778000276652,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 60,
+            "latency_ms": 85.2293819989427,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 61,
+            "latency_ms": 81.70971400249982,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 62,
+            "latency_ms": 76.22986400019727,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 63,
+            "latency_ms": 60.80593600199791,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 64,
+            "latency_ms": 43.60187699785456,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 65,
+            "latency_ms": 46.43257999850903,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 66,
+            "latency_ms": 53.56236099760281,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 67,
+            "latency_ms": 33.64746100123739,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 68,
+            "latency_ms": 47.866573000646895,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 69,
+            "latency_ms": 51.32318200048758,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 70,
+            "latency_ms": 34.22289499940234,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 71,
+            "latency_ms": 55.77148300289991,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 72,
+            "latency_ms": 62.717068001802545,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 73,
+            "latency_ms": 54.005555000912864,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 74,
+            "latency_ms": 64.35844500083476,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 75,
+            "latency_ms": 77.41174799957662,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 76,
+            "latency_ms": 38.04787099943496,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 77,
+            "latency_ms": 47.19935599860037,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 78,
+            "latency_ms": 44.52471300101024,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 79,
+            "latency_ms": 61.413491999701364,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 80,
+            "latency_ms": 38.4922919984092,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 81,
+            "latency_ms": 35.61920300126076,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 82,
+            "latency_ms": 68.18533299883711,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 83,
+            "latency_ms": 46.0033699964697,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 84,
+            "latency_ms": 62.5633059971733,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 85,
+            "latency_ms": 68.03804299852345,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 86,
+            "latency_ms": 60.39660700116656,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 87,
+            "latency_ms": 78.22761799980071,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 88,
+            "latency_ms": 64.72920399755822,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 89,
+            "latency_ms": 52.38088900296134,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 90,
+            "latency_ms": 68.34636100029456,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 91,
+            "latency_ms": 38.864022000780096,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 92,
+            "latency_ms": 37.90819399728207,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 93,
+            "latency_ms": 66.70269900132553,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 94,
+            "latency_ms": 96.65447999941534,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 95,
+            "latency_ms": 79.92377200207557,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 96,
+            "latency_ms": 68.72058699809713,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 97,
+            "latency_ms": 64.85523000083049,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 98,
+            "latency_ms": 40.079398997477256,
+            "ok": true,
+            "error": null
+          },
+          {
+            "index": 99,
+            "latency_ms": 31.459208999876864,
+            "ok": true,
+            "error": null
+          }
+        ]
+      }
+    },
+    "measured_wall_seconds": 39.07483147400126,
+    "full_content_verified": true,
+    "remote_retained": true,
+    "exit_code": 0,
+    "owned_processes_stopped": true
+  },
+  "reference_artifacts": {
+    "directory": "/mnt/d/data/project/bigdata-rust/hadoop-rust/target/reference/official-server-artifacts/server-compare-gi4pabou",
+    "bytes": 2389841,
+    "files": [
+      {
+        "path": "name/current/VERSION",
+        "bytes": 214,
+        "sha256": "36d138afb53acb44017c3cc6b17f46c5bf899ccf8b4492ea72358bc6bbbf3c4c"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000",
+        "bytes": 399,
+        "sha256": "6548f2f39c7af8ed22f15c44b6c4f4cc17345a31e496fe858dbe47d4acca91fd"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000000000.md5",
+        "bytes": 62,
+        "sha256": "dfd7b81d17acdb8e408773374cbde2054dd2c2505b55e530b68fe03b63db4daf"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000001417",
+        "bytes": 12258,
+        "sha256": "497676687a05479651e053d663c7bedb7fda3f92801cad3d5dcf7d14979cfa2a"
+      },
+      {
+        "path": "name/current/fsimage_0000000000000001417.md5",
+        "bytes": 62,
+        "sha256": "1d638126d9ca18964353a1a8dda090b7c5d93c53fb6ad5fbbaae5b32588302a5"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/VERSION",
+        "bytes": 141,
+        "sha256": "fc9eaf2d18b5ff34cca43ff80a15599486a11bc48694133c9a4f96dbeae2c439"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741825",
+        "bytes": 262144,
+        "sha256": "6263f63148773b1a124bea210b830804365d75a53e235ff084accde28fdb9042"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741825_1001.meta",
+        "bytes": 2055,
+        "sha256": "4821862318771662460f2d5608c8cb287faa6c78df4e37a7311bae599e466cc3"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741826",
+        "bytes": 262144,
+        "sha256": "5e7d93c10a9275df9f4ba0f8114f818ab1bb0fd4606b5f439be38357d496f21e"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741826_1002.meta",
+        "bytes": 2055,
+        "sha256": "8e4c9bee3886062068b97a64749ad1f57b1a31c2a74041216ae56877cab7534d"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741827",
+        "bytes": 262144,
+        "sha256": "cc66aff360b57c8448949b3cdb0e2f4e25684357d768492a045c2eeb3b71a5a0"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741827_1003.meta",
+        "bytes": 2055,
+        "sha256": "f6ae6dedc367bb471d83a0bbbdb3c85463cd26ab3396b17f745026092243c0de"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741828",
+        "bytes": 262144,
+        "sha256": "6484c3c11e346e42d0e03a893c9704f0f85da0a2d2950806317410a60b7375fa"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741828_1004.meta",
+        "bytes": 2055,
+        "sha256": "5f93aebfe512ca8ef8684ed7e3fdf5ce6f5a7df759401dcdd7eeaee55b7e5b45"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741829",
+        "bytes": 262144,
+        "sha256": "6263f63148773b1a124bea210b830804365d75a53e235ff084accde28fdb9042"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741829_1005.meta",
+        "bytes": 2055,
+        "sha256": "4821862318771662460f2d5608c8cb287faa6c78df4e37a7311bae599e466cc3"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741830",
+        "bytes": 262144,
+        "sha256": "6263f63148773b1a124bea210b830804365d75a53e235ff084accde28fdb9042"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741830_1006.meta",
+        "bytes": 2055,
+        "sha256": "4821862318771662460f2d5608c8cb287faa6c78df4e37a7311bae599e466cc3"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741831",
+        "bytes": 262144,
+        "sha256": "6263f63148773b1a124bea210b830804365d75a53e235ff084accde28fdb9042"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741831_1007.meta",
+        "bytes": 2055,
+        "sha256": "4821862318771662460f2d5608c8cb287faa6c78df4e37a7311bae599e466cc3"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741832",
+        "bytes": 262144,
+        "sha256": "6263f63148773b1a124bea210b830804365d75a53e235ff084accde28fdb9042"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741832_1008.meta",
+        "bytes": 2055,
+        "sha256": "4821862318771662460f2d5608c8cb287faa6c78df4e37a7311bae599e466cc3"
+      },
+      {
+        "path": "dn-0/current/BP-1424574366-127.0.1.1-1797495407539/current/finalized/subdir0/subdir0/blk_1073741833",
+        "bytes": 262144,
+        "sha256": "5e7d93c10a9275df9f4ba0f8114f818ab1bb0fd4606b5f439be38357d496f21e"
+      },
+      {
+        "path": "dn-0/current/VERSION",
+        "bytes": 229,
+        "sha256": "e7c5a04acb1690359f4d04cc8df4edfa737d9ec822695e9de5f9be1a485903e6"
+      },
+      {
+        "path": "dn-1/current/BP-1424574366-127.0.1.1-1797495407539/current/VERSION",
+        "bytes": 141,
+        "sha256": "fc9eaf2d18b5ff34cca43ff80a15599486a11bc48694133c9a4f96dbeae2c439"
+      },
+      {
+        "path": "dn-1/current/VERSION",
+        "bytes": 229,
+        "sha256": "ef680cf8b1a49f57ed8cadbe9d900100733bf991d9acf9058c537a04c6f88403"
+      },
+      {
+        "path": "dn-2/current/BP-1424574366-127.0.1.1-1797495407539/current/VERSION",
+        "bytes": 141,
+        "sha256": "1e01b77eaeb10e85343a31c3c1a766cee13dca1b7903429c51965fb62e1d1169"
+      },
+      {
+        "path": "dn-2/current/VERSION",
+        "bytes": 229,
+        "sha256": "38c0a5f81d7ed04ca951aa214ed2714c0f1c0c6f4f9cccb35f6185188890fea7"
+      }
+    ]
+  },
+  "exit_code": 0,
+  "owned_processes_stopped": true
+}

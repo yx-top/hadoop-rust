@@ -1,0 +1,129 @@
+{
+  "timestamp_utc": "2026-12-17T05:50:10.744939+00:00",
+  "java": "java version \"17.0.3.1\" 2022-04-22 LTS\nJava(TM) SE Runtime Environment (build 17.0.3.1+2-LTS-6)\nJava HotSpot(TM) 64-Bit Server VM (build 17.0.3.1+2-LTS-6, mixed mode, sharing)",
+  "binary_sha256": {
+    "namenode": "680aea8a871cbc576e67c97a9bd685ed5694b830462a2b50d62b27a5a2c23983",
+    "datanode": "e850c278734246fdcd90ef1b8b69ebd5080d4cda3f7e08f9565b5fb29b932772"
+  },
+  "owned_pids": [
+    13684,
+    32468
+  ],
+  "replication": 1,
+  "harness_source_sha256": {
+    "run.py": "fca177f941314e048914cde065f03634a9a0c5d0e7245dee00dd09544ec91687",
+    "ReferenceClient.java": "48f42460cf9157337c96886ca1d0a867f6661f93d6c7ebcf01cfeca0615932c8",
+    "fetch.py": "6e4f8f20017420b500e6455dd46e1120aadc52b5247107a2f223ea4672873bd9"
+  },
+  "artifact_lock_sha256": "ded09616a972f1173d72039fb044fb21bb9d0a0211b6124a3c767a058bdfda2a",
+  "commands": [
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\namenode.exe",
+      "--bind",
+      "127.0.0.1:53745",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-j5wgtvgr\\nn",
+      "--datanode",
+      "127.0.0.1:53746",
+      "--allow-insecure-simple"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:53746",
+      "--data-dir",
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-j5wgtvgr\\dn",
+      "--namenode",
+      "127.0.0.1:53745",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple"
+    ]
+  ],
+  "java_exit_code": 1,
+  "cases": [
+    {
+      "case": "mkdirs",
+      "passed": true,
+      "detail": "/reference-6ac8a071-a83e-4154-a82d-2f0eff8216f7/source"
+    },
+    {
+      "case": "stat",
+      "passed": true,
+      "detail": "directory owner=hdfs permission=rwxr-xr-x"
+    },
+    {
+      "case": "listStatus",
+      "passed": true,
+      "detail": "one directory named source"
+    },
+    {
+      "case": "setPermission",
+      "passed": true,
+      "detail": "0700 persisted"
+    },
+    {
+      "case": "rename",
+      "passed": true,
+      "detail": "source absent; renamed directory present"
+    },
+    {
+      "case": "getContentSummary",
+      "passed": true,
+      "detail": "directories=2 files=0"
+    },
+    {
+      "case": "missingStat",
+      "passed": true,
+      "detail": "FileNotFoundException"
+    },
+    {
+      "case": "createEmpty",
+      "passed": true,
+      "detail": "official create/complete produced length 0; replication=1"
+    },
+    {
+      "case": "deleteFile",
+      "passed": true,
+      "detail": "file absent"
+    },
+    {
+      "case": "writeNonEmpty",
+      "passed": false,
+      "detail": "java.io.IOException: All datanodes [DatanodeInfoWithStorage[127.0.0.1:53746,DS-127.0.0.1:53746,DISK]] are bad. Aborting..."
+    },
+    {
+      "case": "readNonEmpty",
+      "passed": false,
+      "detail": "org.apache.hadoop.hdfs.CannotObtainBlockLengthException: Cannot obtain block length for LocatedBlock{BP-13684-127.0.0.1-1797486608122:blk_16391_16391; getBlockSize()=0; corrupt=false; offset=4096; locs=[DatanodeInfoWithStorage[127.0.0.1:53746,DS-127.0.0.1:53746,DISK]]; cachedLocs=[]} of /reference-6ac8a071-a83e-4154-a82d-2f0eff8216f7/renamed/data"
+    },
+    {
+      "case": "blockLocations",
+      "passed": false,
+      "detail": "java.lang.Exception: expected 3 blocks, got 2"
+    },
+    {
+      "case": "seekRead",
+      "passed": false,
+      "detail": "org.apache.hadoop.hdfs.CannotObtainBlockLengthException: Cannot obtain block length for LocatedBlock{BP-13684-127.0.0.1-1797486608122:blk_16391_16391; getBlockSize()=0; corrupt=false; offset=4096; locs=[DatanodeInfoWithStorage[127.0.0.1:53746,DS-127.0.0.1:53746,DISK]]; cachedLocs=[]} of /reference-6ac8a071-a83e-4154-a82d-2f0eff8216f7/renamed/data"
+    },
+    {
+      "case": "deleteNonEmpty",
+      "passed": true,
+      "detail": "nonempty multiblock file absent"
+    },
+    {
+      "case": "deleteDirectory",
+      "passed": true,
+      "detail": "directory absent"
+    },
+    {
+      "case": "cleanupOwnNamespace",
+      "passed": true,
+      "detail": "own temporary namespace absent"
+    }
+  ],
+  "work": "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\reference\\run-j5wgtvgr",
+  "scope": "isolated loopback SIMPLE IPC metadata and multiblock DataTransfer; no TLS/Kerberos compatibility claim",
+  "owned_processes_stopped": true
+}

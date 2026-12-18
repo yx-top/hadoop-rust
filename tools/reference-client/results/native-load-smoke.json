@@ -1,0 +1,177 @@
+{
+  "timestamp_utc": "2026-12-17T07:32:26.353444+00:00",
+  "mode": "owned-loopback",
+  "samples_per_phase": 3,
+  "concurrency": 2,
+  "bytes_per_file": 12037,
+  "block_size": 4096,
+  "replication": 3,
+  "payload_sha256": "fe406fcb770557ce2e741b9f52fc846f24b03d7a67ec4fa454923b2df3933dd5",
+  "remote_prefix": "/native-load-45d7912ba99449959d55e170a4f800c3",
+  "work_dir": "D:\\data\\app\\temp\\native-load-9dhadxxr",
+  "scope": "CLI process startup + connection + native HDFS operation; logical bytes; page cache not controlled; no production capacity claim",
+  "script_sha256": "ada4c4ecd640e6a867b241521967ea4f1a94a0e4242099e37013ab4fda9962eb",
+  "binary_sha256": {
+    "namenode": "39413e12d10e2e89fb5787d06f746ba2559db795c17c0de8bd309a22298dbe89",
+    "datanode": "72e75d16b94718abd9949fe2a596427b10b26fffada1e4e696c2ef083f262c70",
+    "hdfs": "0a2c31fc7a4a93ece94668652ada34d029ef436b8df57e199fe76d1c7b8b1889"
+  },
+  "namenode": "127.0.0.1:52544",
+  "client_prefix": [
+    "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\hdfs.exe",
+    "-fs",
+    "hdfs://127.0.0.1:52544",
+    "-user",
+    "hdfs",
+    "-replication",
+    "3",
+    "-block-size",
+    "4096",
+    "dfs"
+  ],
+  "commands": [
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\namenode.exe",
+      "--bind",
+      "127.0.0.1:52544",
+      "--data-dir",
+      "D:\\data\\app\\temp\\native-load-9dhadxxr\\nn",
+      "--allow-insecure-simple",
+      "--datanode",
+      "127.0.0.1:52545",
+      "--datanode",
+      "127.0.0.1:52546",
+      "--datanode",
+      "127.0.0.1:52547"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:52545",
+      "--data-dir",
+      "D:\\data\\app\\temp\\native-load-9dhadxxr\\dn-52545",
+      "--namenode",
+      "127.0.0.1:52544",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple",
+      "--peer",
+      "127.0.0.1:52546",
+      "--peer",
+      "127.0.0.1:52547"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:52546",
+      "--data-dir",
+      "D:\\data\\app\\temp\\native-load-9dhadxxr\\dn-52546",
+      "--namenode",
+      "127.0.0.1:52544",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple",
+      "--peer",
+      "127.0.0.1:52545",
+      "--peer",
+      "127.0.0.1:52547"
+    ],
+    [
+      "D:\\data\\project\\bigdata-rust\\hadoop-rust\\target\\debug\\datanode.exe",
+      "--bind",
+      "127.0.0.1:52547",
+      "--data-dir",
+      "D:\\data\\app\\temp\\native-load-9dhadxxr\\dn-52547",
+      "--namenode",
+      "127.0.0.1:52544",
+      "--heartbeat-seconds",
+      "1",
+      "--allow-insecure-simple",
+      "--peer",
+      "127.0.0.1:52545",
+      "--peer",
+      "127.0.0.1:52546"
+    ]
+  ],
+  "owned_pids": [
+    38832,
+    39524,
+    27884,
+    22020
+  ],
+  "phases": {
+    "write": {
+      "samples": 3,
+      "successful": 3,
+      "failed": 0,
+      "wall_seconds": 0.5029643000016222,
+      "logical_bytes": 36111,
+      "logical_mib_per_second": 0.06847033326149594,
+      "latency_ms": {
+        "p50": 267.7984999900218,
+        "p95": 281.20869999111164,
+        "p99": 281.20869999111164
+      },
+      "percentile_method": "nearest rank; successful samples only",
+      "raw_samples": [
+        {
+          "index": 0,
+          "latency_ms": 267.7984999900218,
+          "ok": true,
+          "error": null
+        },
+        {
+          "index": 1,
+          "latency_ms": 281.20869999111164,
+          "ok": true,
+          "error": null
+        },
+        {
+          "index": 2,
+          "latency_ms": 228.82010000466835,
+          "ok": true,
+          "error": null
+        }
+      ]
+    },
+    "read": {
+      "samples": 3,
+      "successful": 3,
+      "failed": 0,
+      "wall_seconds": 0.08834989999013487,
+      "logical_bytes": 36111,
+      "logical_mib_per_second": 0.38979255487093306,
+      "latency_ms": {
+        "p50": 43.16250000556465,
+        "p95": 44.54440000699833,
+        "p99": 44.54440000699833
+      },
+      "percentile_method": "nearest rank; successful samples only",
+      "raw_samples": [
+        {
+          "index": 0,
+          "latency_ms": 43.16250000556465,
+          "ok": true,
+          "error": null
+        },
+        {
+          "index": 1,
+          "latency_ms": 43.12839999329299,
+          "ok": true,
+          "error": null
+        },
+        {
+          "index": 2,
+          "latency_ms": 44.54440000699833,
+          "ok": true,
+          "error": null
+        }
+      ]
+    }
+  },
+  "measured_wall_seconds": 0.5913919000013266,
+  "full_content_verified": true,
+  "remote_cleanup_ok": true,
+  "exit_code": 0,
+  "owned_processes_stopped": true
+}

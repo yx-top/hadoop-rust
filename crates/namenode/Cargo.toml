@@ -1,0 +1,36 @@
+[package]
+name = "hadoop-namenode"
+edition.workspace = true
+rust-version.workspace = true
+version.workspace = true
+license.workspace = true
+
+[dependencies]
+hadoop-migration = { path = "../migration" }
+hadoop-fsimage = { path = "../fsimage" }
+tempfile = "3"
+crc32c = "0.6"
+crc32fast = "1"
+flate2 = "1"
+hadoop-journal = { path = "../journal" }
+hadoop-common = { path = "../common" }
+hadoop-datanode = { path = "../datanode" }
+hadoop-ipc = { path = "../ipc" }
+hadoop-protocol = { path = "../protocol" }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+prost = "0.14"
+redb = "2.6"
+sha2 = "0.10"
+
+[dev-dependencies]
+hadoop-client = { path = "../client" }
+
+[[bin]]
+name = "namenode"
+path = "src/main.rs"
+
+[lints]
+workspace = true
